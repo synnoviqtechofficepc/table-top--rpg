@@ -1,0 +1,980 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#6366f1" />
+    <title>Character Sheet - RPG Manager</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="components.css" />
+    <link rel="stylesheet" href="animations.css" />
+    <style>
+      /* Character-specific styles */
+      .character-sheet-container {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 2rem;
+      }
+
+      .character-header-section {
+        background: white;
+        border-radius: var(--radius-xl);
+        padding: 2rem;
+        margin-bottom: 2rem;
+        box-shadow: var(--shadow-md);
+      }
+
+      .character-header-grid {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: 2rem;
+        align-items: start;
+      }
+
+      .character-portrait-section {
+        position: relative;
+      }
+
+      .character-portrait {
+        width: 150px;
+        height: 150px;
+        border-radius: var(--radius-xl);
+        background: linear-gradient(
+          135deg,
+          var(--primary-500),
+          var(--secondary-500)
+        );
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 4rem;
+        color: white;
+        font-weight: 800;
+        border: 4px solid white;
+        box-shadow: var(--shadow-lg);
+      }
+
+      .upload-portrait-btn {
+        position: absolute;
+        bottom: -10px;
+        right: -10px;
+        width: 40px;
+        height: 40px;
+        background: var(--primary-500);
+        color: white;
+        border: none;
+        border-radius: 50%;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.25rem;
+        box-shadow: var(--shadow-md);
+      }
+
+      .character-basic-info input {
+        width: 100%;
+        padding: 0.75rem;
+        border: 2px solid var(--gray-200);
+        border-radius: var(--radius-md);
+        font-size: 1rem;
+        margin-bottom: 1rem;
+        transition: all var(--transition-fast);
+      }
+
+      .character-basic-info input:focus {
+        outline: none;
+        border-color: var(--primary-500);
+      }
+
+      .character-name-input {
+        font-size: 2rem !important;
+        font-weight: 800;
+        border: none !important;
+        border-bottom: 2px solid var(--gray-200) !important;
+        border-radius: 0 !important;
+        padding: 0.5rem 0 !important;
+      }
+
+      .info-row {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+      }
+
+      .ability-scores-section {
+        background: white;
+        border-radius: var(--radius-xl);
+        padding: 2rem;
+        margin-bottom: 2rem;
+        box-shadow: var(--shadow-md);
+      }
+
+      .abilities-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+        gap: 1.5rem;
+        margin-top: 1.5rem;
+      }
+
+      .ability-card {
+        background: linear-gradient(
+          135deg,
+          var(--primary-500),
+          var(--secondary-500)
+        );
+        color: white;
+        border-radius: var(--radius-lg);
+        padding: 1.5rem 1rem;
+        text-align: center;
+      }
+
+      .ability-label {
+        font-weight: 700;
+        font-size: 0.875rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 0.75rem;
+        opacity: 0.9;
+      }
+
+      .ability-score-input {
+        width: 70px;
+        height: 70px;
+        margin: 0 auto;
+        text-align: center;
+        font-size: 2rem;
+        font-weight: 800;
+        border: 3px solid white;
+        border-radius: var(--radius-md);
+        background: rgba(255, 255, 255, 0.2);
+        color: white;
+        margin-bottom: 0.75rem;
+      }
+
+      .ability-score-input:focus {
+        outline: none;
+        background: rgba(255, 255, 255, 0.3);
+      }
+
+      .ability-modifier {
+        font-size: 1.5rem;
+        font-weight: 800;
+      }
+
+      .combat-stats-section {
+        background: white;
+        border-radius: var(--radius-xl);
+        padding: 2rem;
+        margin-bottom: 2rem;
+        box-shadow: var(--shadow-md);
+      }
+
+      .combat-stats-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 1.5rem;
+        margin-top: 1.5rem;
+      }
+
+      .stat-box {
+        text-align: center;
+        padding: 1.5rem;
+        background: var(--gray-50);
+        border-radius: var(--radius-lg);
+        border: 2px solid var(--gray-200);
+      }
+
+      .stat-label {
+        font-size: 0.875rem;
+        color: var(--gray-600);
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        margin-bottom: 0.75rem;
+      }
+
+      .stat-input {
+        width: 100%;
+        text-align: center;
+        font-size: 2rem;
+        font-weight: 800;
+        border: none;
+        background: transparent;
+        color: var(--primary-600);
+      }
+
+      .hp-box {
+        grid-column: span 2;
+      }
+
+      .hp-display {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        margin-bottom: 1rem;
+      }
+
+      .hp-input {
+        width: 80px;
+        text-align: center;
+        font-size: 1.75rem;
+        font-weight: 800;
+        border: 2px solid var(--gray-200);
+        border-radius: var(--radius-md);
+        padding: 0.5rem;
+        color: var(--primary-600);
+      }
+
+      .hp-separator {
+        font-size: 1.5rem;
+        font-weight: 800;
+        color: var(--gray-400);
+      }
+
+      .hp-controls {
+        display: flex;
+        gap: 0.5rem;
+        justify-content: center;
+      }
+
+      .hp-btn {
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        border: none;
+        background: var(--primary-500);
+        color: white;
+        font-size: 1.5rem;
+        font-weight: 800;
+        cursor: pointer;
+        transition: all var(--transition-fast);
+      }
+
+      .hp-btn:hover {
+        transform: scale(1.1);
+        background: var(--primary-600);
+      }
+
+      .skills-section,
+      .inventory-section,
+      .spells-section,
+      .notes-section {
+        background: white;
+        border-radius: var(--radius-xl);
+        padding: 2rem;
+        margin-bottom: 2rem;
+        box-shadow: var(--shadow-md);
+      }
+
+      .section-title {
+        font-size: 1.5rem;
+        font-weight: 800;
+        margin-bottom: 1.5rem;
+        color: var(--gray-900);
+      }
+
+      .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 1rem;
+      }
+
+      .skill-item {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        padding: 0.75rem 1rem;
+        background: var(--gray-50);
+        border-radius: var(--radius-md);
+        border: 2px solid var(--gray-200);
+        transition: all var(--transition-fast);
+      }
+
+      .skill-item:hover {
+        border-color: var(--primary-500);
+      }
+
+      .skill-checkbox {
+        width: 20px;
+        height: 20px;
+        cursor: pointer;
+      }
+
+      .skill-name {
+        flex: 1;
+        font-weight: 500;
+      }
+
+      .skill-modifier {
+        font-weight: 800;
+        color: var(--primary-600);
+      }
+
+      .inventory-controls {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 1.5rem;
+      }
+
+      .gold-display {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        padding: 0.75rem 1.5rem;
+        background: linear-gradient(135deg, #fbbf24, #f59e0b);
+        color: white;
+        border-radius: var(--radius-lg);
+        font-weight: 700;
+      }
+
+      .gold-input {
+        width: 100px;
+        text-align: center;
+        background: rgba(255, 255, 255, 0.3);
+        border: none;
+        color: white;
+        font-weight: 800;
+        padding: 0.25rem 0.5rem;
+        border-radius: var(--radius-md);
+      }
+
+      .inventory-list {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+      }
+
+      .inventory-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 1.5rem;
+        background: var(--gray-50);
+        border-radius: var(--radius-md);
+        border: 2px solid var(--gray-200);
+      }
+
+      .item-info {
+        flex: 1;
+      }
+
+      .item-name {
+        font-weight: 600;
+        color: var(--gray-900);
+        margin-bottom: 0.25rem;
+      }
+
+      .item-details {
+        font-size: 0.875rem;
+        color: var(--gray-600);
+      }
+
+      .item-actions {
+        display: flex;
+        gap: 0.5rem;
+      }
+
+      .spells-list {
+        display: grid;
+        gap: 1rem;
+      }
+
+      .spell-item {
+        padding: 1.5rem;
+        background: var(--gray-50);
+        border-radius: var(--radius-lg);
+        border: 2px solid var(--gray-200);
+      }
+
+      .spell-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: start;
+        margin-bottom: 0.75rem;
+      }
+
+      .spell-name {
+        font-size: 1.125rem;
+        font-weight: 700;
+        color: var(--primary-600);
+      }
+
+      .spell-level {
+        background: var(--primary-500);
+        color: white;
+        padding: 0.25rem 0.75rem;
+        border-radius: var(--radius-md);
+        font-size: 0.875rem;
+        font-weight: 600;
+      }
+
+      .spell-description {
+        color: var(--gray-700);
+        line-height: 1.6;
+      }
+
+      .notes-textarea {
+        width: 100%;
+        min-height: 250px;
+        padding: 1.5rem;
+        border: 2px solid var(--gray-200);
+        border-radius: var(--radius-lg);
+        font-family: inherit;
+        font-size: 1rem;
+        line-height: 1.6;
+        resize: vertical;
+      }
+
+      .notes-textarea:focus {
+        outline: none;
+        border-color: var(--primary-500);
+      }
+
+      .character-actions {
+        position: sticky;
+        bottom: 2rem;
+        display: flex;
+        gap: 1rem;
+        justify-content: flex-end;
+        z-index: 10;
+      }
+
+      .floating-action-btn {
+        padding: 1rem 2rem;
+        font-size: 1.125rem;
+        box-shadow: var(--shadow-xl);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- CRITICAL: Apply theme immediately to prevent flash -->
+    <script>
+      (function () {
+        try {
+          const settings = JSON.parse(
+            localStorage.getItem("userSettings") || "{}",
+          );
+          const theme = settings.theme || "light";
+          document.body.classList.add("theme-" + theme);
+        } catch (e) {
+          document.body.classList.add("theme-light");
+        }
+      })();
+    </script>
+    <script>
+      (function () {
+        try {
+          const settings = JSON.parse(
+            localStorage.getItem("userSettings") || "{}",
+          );
+          const theme = settings.theme || "light";
+          document.body.classList.add("theme-" + theme);
+        } catch (e) {
+          document.body.classList.add("theme-light");
+        }
+      })();
+    </script>
+
+    <!-- RTL initialization -->
+    <script>
+      (function () {
+        try {
+          const rtlEnabled = JSON.parse(
+            localStorage.getItem("rtlEnabled") || "false",
+          );
+          if (rtlEnabled === true) {
+            document.body.classList.add("rtl-mode");
+            document.documentElement.setAttribute("dir", "rtl");
+          }
+        } catch (e) {
+          document.documentElement.setAttribute("dir", "ltr");
+        }
+      })();
+    </script>
+    <!-- Rest of your content... -->
+    <div class="app-layout">
+      <!-- Sidebar -->
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+          <div class="sidebar-logo">
+            <span class="logo-icon">🎲</span>
+            <h2>RPG Dashboard</h2>
+          </div>
+          <button class="sidebar-toggle" onclick="toggleSidebar()">
+            <span class="hamburger"></span>
+          </button>
+        </div>
+        <nav class="sidebar-nav">
+          <a href="dashboard.html" class="nav-link">
+            <span class="nav-icon">🏠</span>
+            <span class="nav-text">Dashboard</span>
+          </a>
+          <a href="character.html" class="nav-link">
+            <span class="nav-icon">⚔️</span>
+            <span class="nav-text">Characters</span>
+          </a>
+          <a href="campaign.html" class="nav-link">
+            <span class="nav-icon">🗺️</span>
+            <span class="nav-text">Campaigns</span>
+          </a>
+          <a href="session.html" class="nav-link">
+            <span class="nav-icon">🎮</span>
+            <span class="nav-text">Live Session</span>
+          </a>
+          <a href="library.html" class="nav-link">
+            <span class="nav-icon">📚</span>
+            <span class="nav-text">Library</span>
+          </a>
+
+          <!-- Appearance Dropdown -->
+          <div class="nav-dropdown">
+            <a
+              href="javascript:void(0)"
+              class="nav-link nav-dropdown-toggle"
+              onclick="toggleAppearanceDropdown()"
+            >
+              <span class="nav-icon">🎨</span>
+              <span class="nav-text">Appearance</span>
+              <span class="dropdown-arrow" id="appearanceArrow">▼</span>
+            </a>
+            <div class="nav-dropdown-content" id="appearanceDropdown">
+              <button
+                class="theme-dropdown-option active"
+                data-theme="light"
+                onclick="selectThemeFromDropdown('light')"
+              >
+                <span class="theme-icon">☀️</span>
+                <span class="theme-name">Light</span>
+                <span class="theme-check">✓</span>
+              </button>
+              <button
+                class="theme-dropdown-option"
+                data-theme="dark"
+                onclick="selectThemeFromDropdown('dark')"
+              >
+                <span class="theme-icon">🌙</span>
+                <span class="theme-name">Dark</span>
+                <span class="theme-check">✓</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- RTL Toggle -->
+          <a href="javascript:void(0)" class="nav-link" onclick="toggleRTL()">
+            <span class="nav-icon">🔄</span>
+            <span class="nav-text" id="rtlToggleText">Enable RTL</span>
+          </a>
+
+          <a href="settings.html" class="nav-link">
+            <span class="nav-icon">⚙️</span>
+            <span class="nav-text">Settings</span>
+          </a>
+        </nav>
+        <div class="sidebar-footer">
+          <div class="user-profile" id="userProfile">
+            <div class="user-avatar">
+              <span id="userAvatar">U</span>
+            </div>
+            <div class="user-info">
+              <div class="user-name" id="userName">Loading...</div>
+              <div class="user-role" id="userRole">Player</div>
+            </div>
+          </div>
+          <button class="btn btn-danger" onclick="logout()">
+            <span>Logout</span>
+          </button>
+        </div>
+      </aside>
+      <!-- Main Content -->
+      <main class="main-content">
+        <!-- Top Bar -->
+        <header class="top-bar">
+          <div class="page-title-section">
+            <h1 class="page-title">Character Sheet</h1>
+            <p class="page-subtitle">Manage your character</p>
+          </div>
+          <div class="top-bar-actions">
+            <select
+              id="characterSelector"
+              class="btn btn-secondary"
+              onchange="switchCharacter(this.value)"
+            >
+              <option value="">Select Character...</option>
+            </select>
+            <button class="btn btn-success" onclick="saveCharacter()">
+              <span>💾 Save Character</span>
+            </button>
+          </div>
+        </header>
+
+        <div class="character-sheet-container">
+          <!-- Character Header -->
+          <div class="character-header-section">
+            <div class="character-header-grid">
+              <div class="character-portrait-section">
+                <div class="character-portrait" id="characterPortrait">C</div>
+                <button class="upload-portrait-btn" onclick="uploadPortrait()">
+                  📷
+                </button>
+              </div>
+              <div class="character-basic-info">
+                <input
+                  type="text"
+                  id="charName"
+                  class="character-name-input"
+                  placeholder="Character Name"
+                />
+                <div class="info-row">
+                  <input
+                    type="text"
+                    id="charClass"
+                    placeholder="Class (e.g., Fighter)"
+                  />
+                  <input
+                    type="text"
+                    id="charRace"
+                    placeholder="Race (e.g., Human)"
+                  />
+                  <input
+                    type="number"
+                    id="charLevel"
+                    placeholder="Level"
+                    min="1"
+                    max="20"
+                    value="1"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Ability Scores -->
+          <div class="ability-scores-section">
+            <h2 class="section-title">Ability Scores</h2>
+            <div class="abilities-grid">
+              <div class="ability-card">
+                <div class="ability-label">Strength</div>
+                <input
+                  type="number"
+                  id="strScore"
+                  class="ability-score-input"
+                  value="10"
+                  min="1"
+                  max="30"
+                  onchange="updateModifiers()"
+                />
+                <div class="ability-modifier" id="strMod">+0</div>
+              </div>
+              <div class="ability-card">
+                <div class="ability-label">Dexterity</div>
+                <input
+                  type="number"
+                  id="dexScore"
+                  class="ability-score-input"
+                  value="10"
+                  min="1"
+                  max="30"
+                  onchange="updateModifiers()"
+                />
+                <div class="ability-modifier" id="dexMod">+0</div>
+              </div>
+              <div class="ability-card">
+                <div class="ability-label">Constitution</div>
+                <input
+                  type="number"
+                  id="conScore"
+                  class="ability-score-input"
+                  value="10"
+                  min="1"
+                  max="30"
+                  onchange="updateModifiers()"
+                />
+                <div class="ability-modifier" id="conMod">+0</div>
+              </div>
+              <div class="ability-card">
+                <div class="ability-label">Intelligence</div>
+                <input
+                  type="number"
+                  id="intScore"
+                  class="ability-score-input"
+                  value="10"
+                  min="1"
+                  max="30"
+                  onchange="updateModifiers()"
+                />
+                <div class="ability-modifier" id="intMod">+0</div>
+              </div>
+              <div class="ability-card">
+                <div class="ability-label">Wisdom</div>
+                <input
+                  type="number"
+                  id="wisScore"
+                  class="ability-score-input"
+                  value="10"
+                  min="1"
+                  max="30"
+                  onchange="updateModifiers()"
+                />
+                <div class="ability-modifier" id="wisMod">+0</div>
+              </div>
+              <div class="ability-card">
+                <div class="ability-label">Charisma</div>
+                <input
+                  type="number"
+                  id="chaScore"
+                  class="ability-score-input"
+                  value="10"
+                  min="1"
+                  max="30"
+                  onchange="updateModifiers()"
+                />
+                <div class="ability-modifier" id="chaMod">+0</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Combat Stats -->
+          <div class="combat-stats-section">
+            <h2 class="section-title">Combat Stats</h2>
+            <div class="combat-stats-grid">
+              <div class="stat-box">
+                <div class="stat-label">Armor Class</div>
+                <input
+                  type="number"
+                  id="ac"
+                  class="stat-input"
+                  value="10"
+                  min="0"
+                />
+              </div>
+              <div class="stat-box">
+                <div class="stat-label">Initiative</div>
+                <input
+                  type="number"
+                  id="initiative"
+                  class="stat-input"
+                  value="0"
+                />
+              </div>
+              <div class="stat-box">
+                <div class="stat-label">Speed</div>
+                <input
+                  type="number"
+                  id="speed"
+                  class="stat-input"
+                  value="30"
+                  min="0"
+                />
+              </div>
+              <div class="stat-box hp-box">
+                <div class="stat-label">Hit Points</div>
+                <div class="hp-display">
+                  <input
+                    type="number"
+                    id="currentHP"
+                    class="hp-input"
+                    value="10"
+                    min="0"
+                  />
+                  <span class="hp-separator">/</span>
+                  <input
+                    type="number"
+                    id="maxHP"
+                    class="hp-input"
+                    value="10"
+                    min="1"
+                  />
+                </div>
+                <div class="hp-controls">
+                  <button class="hp-btn" onclick="adjustHP(-5)">-5</button>
+                  <button class="hp-btn" onclick="adjustHP(-1)">-1</button>
+                  <button class="hp-btn" onclick="adjustHP(1)">+1</button>
+                  <button class="hp-btn" onclick="adjustHP(5)">+5</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skills -->
+          <div class="skills-section">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid" id="skillsList">
+              <!-- Skills will be generated here -->
+            </div>
+          </div>
+
+          <!-- Inventory -->
+          <div class="inventory-section">
+            <h2 class="section-title">Inventory</h2>
+            <div class="inventory-controls">
+              <button class="btn btn-primary" onclick="addItemPrompt()">
+                <span>+ Add Item</span>
+              </button>
+              <div class="gold-display">
+                <span>💰 Gold:</span>
+                <input
+                  type="number"
+                  id="goldAmount"
+                  class="gold-input"
+                  value="0"
+                  min="0"
+                />
+              </div>
+            </div>
+            <div class="inventory-list" id="inventoryList">
+              <!-- Inventory items will be listed here -->
+            </div>
+          </div>
+
+          <!-- Spells -->
+          <div class="spells-section">
+            <h2 class="section-title">Spells</h2>
+            <button class="btn btn-primary mb-3" onclick="addSpellPrompt()">
+              <span>+ Add Spell</span>
+            </button>
+            <div class="spells-list" id="spellsList">
+              <!-- Spells will be listed here -->
+            </div>
+          </div>
+
+          <!-- Notes & Backstory -->
+          <div class="notes-section">
+            <h2 class="section-title">Notes & Backstory</h2>
+            <textarea
+              id="charNotes"
+              class="notes-textarea"
+              placeholder="Write your character's backstory, personality traits, bonds, flaws, and any other notes..."
+            ></textarea>
+          </div>
+
+          <!-- Floating Action Buttons -->
+          <div class="character-actions">
+            <button
+              class="btn btn-secondary floating-action-btn"
+              onclick="window.location.href = 'dashboard.html'"
+            >
+              <span>← Back to Dashboard</span>
+            </button>
+            <button
+              class="btn btn-success floating-action-btn"
+              onclick="saveCharacter()"
+            >
+              <span>💾 Save Character</span>
+            </button>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <!-- Toast Container -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <script src="storage.js"></script>
+    <script src="app.js"></script>
+    <script src="character.js"></script>
+    <!-- FOOTER -->
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- Column 1: Brand -->
+          <div class="footer-col-brand">
+            <a href="index.html" class="footer-logo">
+              <span class="logo-icon">🎲</span>
+              <span class="logo-text">RPG Dashboard</span>
+            </a>
+            <p class="footer-description">
+              Your digital companion for epic tabletop adventures. Manage campaigns, track characters, and run sessions with ease.
+            </p>
+            <div class="footer-social-links">
+              <a href="https://facebook.com" class="social-icon" title="Facebook">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              </a>
+              <a href="https://twitter.com" class="social-icon" title="Twitter">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+              <a href="https://instagram.com" class="social-icon" title="Instagram">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.791-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.209-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </a>
+              <a href="https://youtube.com" class="social-icon" title="YouTube">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Column 2: Quick Links -->
+          <div class="footer-col-links">
+            <h4 class="footer-col-title">Quick Links</h4>
+            <ul class="footer-links-list">
+              <li><a href="dashboard.html" class="quick-link">Dashboard</a></li>
+              <li><a href="character.html" class="quick-link">Characters</a></li>
+              <li><a href="campaign.html" class="quick-link">Campaigns</a></li>
+              <li><a href="library.html" class="quick-link">Library</a></li>
+              <li><a href="blog.html" class="quick-link">Blog</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Support -->
+          <div class="footer-col-support">
+            <h4 class="footer-col-title">Support</h4>
+            <ul class="footer-links-list">
+              <li><a href="documentation.html">📖 Documentation</a></li>
+              <li><a href="support.html">🛠️ Help Center</a></li>
+              <li><a href="faq.html">❓ FAQ</a></li>
+              <li><a href="404.html">⚠️ System 404</a></li>
+              <li><a href="careers.html">💼 Careers</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 4: Contact Info -->
+          <div class="footer-col-contact">
+            <h4 class="footer-col-title">Contact Info</h4>
+            <div class="footer-contact-item">
+              <span class="contact-icon">📍</span>
+              <span>123 Dragon Street, Critical City, CC 12345</span>
+            </div>
+            <div class="footer-contact-item">
+              <span class="contact-icon">📞</span>
+              <span>+1 (234) 567-8900</span>
+            </div>
+            <div class="footer-contact-item">
+              <span class="contact-icon">✉️</span>
+              <span>info@rpgdashboard.com</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 ASR RPG Dashboard. All rights reserved.</p>
+          <p>Powered by ASR | ThemeForest Quality Guaranteed</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Push footer to bottom script -->
+    <script>
+      // Update footer theme indicator
+      function updateFooterTheme() {
+        const footerThemeText = document.getElementById("footerThemeText");
+        if (!footerThemeText) return;
+
+        const body = document.body;
+        let theme = "Light";
+
+        if (body.classList.contains("theme-dark")) {
+          theme = "Dark";
+        } else if (body.classList.contains("theme-blue")) {
+          theme = "Ocean Blue";
+        }
+
+        footerThemeText.textContent = `Theme: ${theme}`;
+      }
+
+      // Update on page load
+      document.addEventListener("DOMContentLoaded", updateFooterTheme);
+    </script>
+  </body>
+</html>

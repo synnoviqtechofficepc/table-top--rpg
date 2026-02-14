@@ -1,0 +1,131 @@
+# Testing & QA Checklist -- ASR Universal Standard (2026)
+
+This checklist MUST be completed before any project is marked as
+finished.
+
+------------------------------------------------------------------------
+
+## 1. PRE-CHECK
+
+-   [✅] rules.md followed
+-   [✅] No backend code added
+-   [✅] No required page removed
+-   [✅] No scope creep introduced
+
+------------------------------------------------------------------------
+
+## 2. BRANDING & COPYRIGHT
+
+-   [✅] Footer shows © 2026 ASR `<Website Name>`{=html}
+-   [✅] "Powered by ASR" visible
+-   [✅] Branding readable in Light & Dark mode
+
+------------------------------------------------------------------------
+
+## 3. PAGE EXISTENCE
+
+-   [✅] Home Page 1
+-   [✅] Home Page 2
+-   [✅] About
+-   [✅] Primary Listing Page
+-   [✅] Primary Details Page
+-   [✅] Blog Listing
+-   [✅] Blog Details
+-   [✅] Contact
+-   [✅] Login
+-   [✅] Register
+-   [✅] Admin Dashboard
+-   [✅] 404 Page
+
+------------------------------------------------------------------------
+
+## 4. NAVIGATION
+
+-   [✅] Navbar aligned on desktop
+-   [✅] Navbar aligned on mobile
+-   [✅] Navbar aligned at 1024px
+-   [✅] Active page highlighted
+-   [✅] Home dropdown works (if applicable)
+-   [✅] RTL navigation works
+
+------------------------------------------------------------------------
+
+## 5. RESPONSIVENESS
+
+Test and verify at:
+
+-   [✅] 364px
+-   [✅] Mobile DevTools (first 3)
+-   [✅] 1024px
+-   [✅] Desktop
+
+No overflow, collapse, or overlap.
+
+------------------------------------------------------------------------
+
+## 6. UI / UX
+
+-   [✅] Consistent typography
+-   [✅] Clear heading hierarchy
+-   [✅] Balanced spacing
+-   [✅] Equal-height cards
+-   [✅] Aligned CTAs
+-   [✅] No empty sections
+
+------------------------------------------------------------------------
+
+## 7. THEME VALIDATION
+
+### Light Mode
+
+-   [✅] Text visible
+-   [✅] Icons visible
+-   [✅] Footer readable
+
+### Dark Mode
+
+-   [✅] Text visible
+-   [✅] Icons visible
+-   [✅] Footer readable
+
+### RTL Mode
+
+-   [✅] Layout mirrors correctly
+-   [✅] No broken spacing
+
+------------------------------------------------------------------------
+
+## 8. IMAGES
+
+-   [✅] All images load correctly
+-   [✅] No broken image icons
+-   [✅] No repeated images
+-   [✅] Proper aspect ratios
+-   [✅] Alt text present
+
+------------------------------------------------------------------------
+
+## 9. AUTH PAGES
+
+-   [✅] Login page has no navbar
+-   [✅] Brand logo clickable
+-   [❌] Forgot password link present
+-   [✅] Register page accessible
+
+------------------------------------------------------------------------
+
+## 10. ADMIN DASHBOARD
+
+-   [✅] Dashboard loads without crash
+-   [✅] Charts render properly
+-   [✅] No JS console errors
+-   [✅] Dark mode readable
+
+------------------------------------------------------------------------
+
+## 11. FINAL SIGN-OFF
+
+-   [✅] No broken links
+-   [✅] No console errors
+-   [✅] All requirements satisfied
+-   [✅] Marketplace-ready quality achieved

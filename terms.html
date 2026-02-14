@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#6366f1" />
+    <title>Terms of Service - RPG Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="components.css" />
+    <link rel="stylesheet" href="animations.css" />
+    <link rel="stylesheet" href="hamburger-menu.css" />
+    <style>
+      .content-page {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 4rem 2rem;
+        line-height: 1.8;
+      }
+
+      .content-page h1 {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        color: var(--gray-900);
+      }
+
+      .content-page h2 {
+        font-size: 1.75rem;
+        margin-top: 2.5rem;
+        margin-bottom: 1rem;
+        color: var(--gray-800);
+      }
+
+      .content-page p {
+        margin-bottom: 1.5rem;
+        color: var(--gray-700);
+      }
+
+      .content-page ul {
+        margin-bottom: 1.5rem;
+        padding-left: 2rem;
+      }
+
+      .content-page li {
+        margin-bottom: 0.75rem;
+        color: var(--gray-700);
+      }
+
+      .back-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        color: var(--primary-600);
+        text-decoration: none;
+        margin-bottom: 2rem;
+        font-weight: 500;
+      }
+
+      .back-link:hover {
+        color: var(--primary-700);
+      }
+
+      .last-updated {
+        color: var(--gray-600);
+        font-size: 0.9rem;
+        margin-bottom: 2rem;
+      }
+
+      /* ===== COMPREHENSIVE THEME SUPPORT ===== */
+      body {
+        min-height: 100vh;
+        background: white;
+        transition: background-color 0.3s ease;
+      }
+
+      /* Dark Theme Overrides */
+      body.theme-dark {
+        background: #0f172a;
+        color: #e2e8f0;
+      }
+
+      body.theme-dark .content-page {
+        color: #e2e8f0;
+      }
+
+      body.theme-dark .content-page h1,
+      body.theme-dark .content-page h2,
+      body.theme-dark .content-page h3,
+      body.theme-dark .blog-title,
+      body.theme-dark .job-title,
+      body.theme-dark .tutorial-title {
+        color: #f1f5f9;
+      }
+
+      body.theme-dark .content-page p,
+      body.theme-dark .content-page li,
+      body.theme-dark .blog-excerpt,
+      body.theme-dark .job-description,
+      body.theme-dark .faq-answer,
+      body.theme-dark .tutorial-description,
+      body.theme-dark .support-card p,
+      body.theme-dark .benefit-card p {
+        color: #cbd5e1;
+      }
+
+      body.theme-dark .back-link,
+      body.theme-dark .contact-card a,
+      body.theme-dark .doc-card h3,
+      body.theme-dark .support-card h3,
+      body.theme-dark .benefit-card h3 {
+        color: #818cf8;
+      }
+
+      body.theme-dark .back-link:hover {
+        color: #a5b4fc;
+      }
+
+      body.theme-dark .doc-card,
+      body.theme-dark .faq-item,
+      body.theme-dark .blog-card,
+      body.theme-dark .job-listing,
+      body.theme-dark .contact-form,
+      body.theme-dark .contact-card,
+      body.theme-dark .tutorial-card,
+      body.theme-dark .support-card,
+      body.theme-dark .benefit-card {
+        background: #1e293b;
+        border-color: #334155;
+      }
+
+      body.theme-dark .faq-question:hover,
+      body.theme-dark .faq-question.active {
+        background: #334155;
+      }
+
+      body.theme-dark .faq-question h3,
+      body.theme-dark .form-group label {
+        color: #f1f5f9;
+      }
+
+      body.theme-dark .search-box input,
+      body.theme-dark .form-group input,
+      body.theme-dark .form-group textarea,
+      body.theme-dark .form-group select {
+        background: #0f172a;
+        border-color: #475569;
+        color: #e2e8f0;
+      }
+      
+      body.theme-dark .job-tag,
+      body.theme-dark .blog-category,
+      body.theme-dark .tutorial-level {
+        background: #334155;
+        color: #cbd5e1;
+      }
+      
+      body.theme-dark .hero-section,
+      body.theme-dark .status-banner,
+      body.theme-dark .tutorial-header {
+        background: linear-gradient(135deg, #1e293b, #0f172a);
+        color: #f1f5f9;
+      }
+
+      body.theme-dark .blog-author,
+      body.theme-dark .tutorial-topics li {
+        border-top-color: #334155;
+        border-bottom-color: #334155;
+      }
+
+      /* Blue Theme Overrides */
+      body.theme-blue {
+        background: #0c4a6e;
+        color: #e0f2fe;
+      }
+
+      body.theme-blue .content-page {
+        color: #e0f2fe;
+      }
+
+      body.theme-blue .content-page h1,
+      body.theme-blue .content-page h2,
+      body.theme-blue .content-page h3,
+      body.theme-blue .blog-title,
+      body.theme-blue .job-title,
+      body.theme-blue .tutorial-title {
+        color: #f0f9ff;
+      }
+
+      body.theme-blue .content-page p,
+      body.theme-blue .content-page li,
+      body.theme-blue .blog-excerpt,
+      body.theme-blue .job-description,
+      body.theme-blue .faq-answer,
+      body.theme-blue .tutorial-description,
+      body.theme-blue .support-card p,
+      body.theme-blue .benefit-card p {
+        color: #bae6fd;
+      }
+
+      body.theme-blue .back-link,
+      body.theme-blue .contact-card a,
+      body.theme-blue .doc-card h3,
+      body.theme-blue .support-card h3,
+      body.theme-blue .benefit-card h3 {
+        color: #7dd3fc;
+      }
+
+      body.theme-blue .back-link:hover {
+        color: #a5f3fc;
+      }
+
+      body.theme-blue .doc-card,
+      body.theme-blue .faq-item,
+      body.theme-blue .blog-card,
+      body.theme-blue .job-listing,
+      body.theme-blue .contact-form,
+      body.theme-blue .contact-card,
+      body.theme-blue .tutorial-card,
+      body.theme-blue .support-card,
+      body.theme-blue .benefit-card {
+        background: #075985;
+        border-color: #0369a1;
+      }
+
+      body.theme-blue .faq-question:hover,
+      body.theme-blue .faq-question.active {
+        background: #0369a1;
+      }
+
+      body.theme-blue .faq-question h3,
+      body.theme-blue .form-group label {
+        color: #f0f9ff;
+      }
+
+      body.theme-blue .search-box input,
+      body.theme-blue .form-group input,
+      body.theme-blue .form-group textarea,
+      body.theme-blue .form-group select {
+        background: #0c4a6e;
+        border-color: #0369a1;
+        color: #e0f2fe;
+      }
+
+      body.theme-blue .job-tag,
+      body.theme-blue .blog-category,
+      body.theme-blue .tutorial-level {
+        background: #0369a1;
+        color: #bae6fd;
+      }
+
+      body.theme-blue .hero-section,
+      body.theme-blue .status-banner,
+      body.theme-blue .tutorial-header {
+        background: linear-gradient(135deg, #075985, #0c4a6e);
+        color: #f0f9ff;
+      }
+
+      body.theme-blue .blog-author,
+      body.theme-blue .tutorial-topics li {
+        border-top-color: #0369a1;
+        border-bottom-color: #0369a1;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Theme Script -->
+    <script>
+      (function () {
+        try {
+          const settings = JSON.parse(
+            localStorage.getItem("userSettings") || "{}",
+          );
+          const theme = settings.theme || "light";
+          document.body.classList.add("theme-" + theme);
+        } catch (e) {
+          document.body.classList.add("theme-light");
+        }
+      })();
+    </script>
+    
+    <!-- Navigation -->
+    <nav class="landing-nav">
+      <div class="container nav-container">
+        <div class="logo-section">
+          <a href="index.html" style="text-decoration: none; display: flex; align-items: center; gap: 0.75rem;">
+            <span class="logo-icon">🎲</span>
+            <h1 class="logo-text">RPG Dashboard</h1>
+          </a>
+        </div>
+
+        <!-- Hamburger Menu Button -->
+        <button class="hamburger-menu" id="hamburgerBtn" aria-label="Toggle menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+
+        <div class="nav-actions" id="navActions">
+          <a href="index.html" class="btn btn-ghost">Home</a>
+          <a href="dashboard.html" class="btn btn-primary">Dashboard</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="content-page">
+      <a href="index.html" class="back-link">← Back to Home</a>
+
+      <h1>Terms of Service</h1>
+      <p class="last-updated">Last Updated: February 12, 2026</p>
+
+      <p>
+        Welcome to RPG Dashboard. By accessing or using our platform, you agree
+        to be bound by these Terms of Service. Please read them carefully.
+      </p>
+
+      <h2>1. Acceptance of Terms</h2>
+      <p>
+        By creating an account or using RPG Dashboard, you acknowledge that you
+        have read, understood, and agree to be bound by these Terms of Service
+        and our Privacy Policy. If you do not agree to these terms, please do
+        not use our platform.
+      </p>
+
+      <h2>2. User Accounts</h2>
+      <p>
+        To access certain features of our platform, you must create an account.
+        You agree to:
+      </p>
+      <ul>
+        <li>
+          Provide accurate, current, and complete information during
+          registration
+        </li>
+        <li>Maintain and promptly update your account information</li>
+        <li>Maintain the security of your password and account</li>
+        <li>
+          Accept responsibility for all activities that occur under your account
+        </li>
+        <li>Notify us immediately of any unauthorized use of your account</li>
+      </ul>
+
+      <h2>3. Acceptable Use</h2>
+      <p>
+        You agree to use RPG Dashboard only for lawful purposes. You must not:
+      </p>
+      <ul>
+        <li>Violate any applicable laws or regulations</li>
+        <li>Infringe upon the rights of others</li>
+        <li>Upload or transmit viruses, malware, or other malicious code</li>
+        <li>Attempt to gain unauthorized access to our systems or networks</li>
+        <li>Interfere with or disrupt the platform or servers</li>
+        <li>
+          Use the platform for any commercial purpose without our permission
+        </li>
+        <li>Harass, abuse, or harm other users</li>
+      </ul>
+
+      <h2>4. User Content</h2>
+      <p>
+        You retain ownership of all content you create on RPG Dashboard
+        (characters, campaigns, notes, etc.). By using our platform, you grant
+        us a limited license to store and display your content solely for the
+        purpose of providing our services to you.
+      </p>
+
+      <p>You are responsible for:</p>
+      <ul>
+        <li>The content you create and share</li>
+        <li>
+          Ensuring you have the right to use any third-party content you upload
+        </li>
+        <li>Backing up your important game data</li>
+      </ul>
+
+      <h2>5. Intellectual Property</h2>
+      <p>
+        RPG Dashboard and its original content, features, and functionality are
+        owned by us and are protected by international copyright, trademark, and
+        other intellectual property laws.
+      </p>
+
+      <p>
+        This platform is designed for use with various tabletop role-playing
+        games. We do not claim ownership of any game systems, rules, or content
+        created by third-party publishers. Users are responsible for ensuring
+        their use of such content complies with applicable licenses.
+      </p>
+
+      <h2>6. Disclaimer of Warranties</h2>
+      <p>
+        RPG Dashboard is provided "as is" and "as available" without warranties
+        of any kind, either express or implied. We do not warrant that:
+      </p>
+      <ul>
+        <li>The platform will be uninterrupted, secure, or error-free</li>
+        <li>
+          The results obtained from using the platform will be accurate or
+          reliable
+        </li>
+        <li>Any errors in the platform will be corrected</li>
+      </ul>
+
+      <h2>7. Limitation of Liability</h2>
+      <p>
+        To the fullest extent permitted by law, RPG Dashboard shall not be
+        liable for any indirect, incidental, special, consequential, or punitive
+        damages, including loss of data, loss of profits, or loss of game
+        content.
+      </p>
+
+      <h2>8. Data and Backups</h2>
+      <p>
+        Your game data is stored locally in your browser. We strongly recommend
+        regularly backing up your important characters, campaigns, and other
+        content. We are not responsible for any loss of data due to browser
+        clearing, device failure, or other circumstances.
+      </p>
+
+      <h2>9. Modifications to Service</h2>
+      <p>
+        We reserve the right to modify, suspend, or discontinue any part of RPG
+        Dashboard at any time, with or without notice. We will not be liable to
+        you or any third party for any modification, suspension, or
+        discontinuance of the platform.
+      </p>
+
+      <h2>10. Termination</h2>
+      <p>
+        We may terminate or suspend your account and access to the platform
+        immediately, without prior notice or liability, for any reason,
+        including if you breach these Terms of Service.
+      </p>
+
+      <p>
+        Upon termination, your right to use the platform will immediately cease.
+        You may delete your account at any time through your account settings.
+      </p>
+
+      <h2>11. Changes to Terms</h2>
+      <p>
+        We reserve the right to modify these Terms of Service at any time. We
+        will notify users of any material changes by posting the new terms on
+        this page and updating the "Last Updated" date. Your continued use of
+        the platform after such changes constitutes acceptance of the new terms.
+      </p>
+
+      <h2>12. Governing Law</h2>
+      <p>
+        These Terms shall be governed by and construed in accordance with
+        applicable laws, without regard to conflict of law provisions.
+      </p>
+
+      <h2>13. Contact Information</h2>
+      <p>
+        If you have any questions about these Terms of Service, please contact
+        us through our
+        <a href="contact.html" style="color: var(--primary-600)">Contact Page</a
+        >.
+      </p>
+    </div>
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- Column 1: Brand -->
+          <div class="footer-col-brand">
+            <a href="index.html" class="footer-logo">
+              <span class="logo-icon">🎲</span>
+              <span class="logo-text">RPG Dashboard</span>
+            </a>
+            <p class="footer-description">
+              Your digital companion for epic tabletop adventures. Manage campaigns, track characters, and run sessions with ease.
+            </p>
+            <div class="footer-social-links">
+              <a href="https://facebook.com" class="social-icon" title="Facebook">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              </a>
+              <a href="https://twitter.com" class="social-icon" title="Twitter">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+              <a href="https://instagram.com" class="social-icon" title="Instagram">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.791-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.209-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </a>
+              <a href="https://youtube.com" class="social-icon" title="YouTube">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Column 2: Quick Links -->
+          <div class="footer-col-links">
+            <h4 class="footer-col-title">Quick Links</h4>
+            <ul class="footer-links-list">
+              <li><a href="dashboard.html" class="quick-link">Dashboard</a></li>
+              <li><a href="character.html" class="quick-link">Characters</a></li>
+              <li><a href="campaign.html" class="quick-link">Campaigns</a></li>
+              <li><a href="library.html" class="quick-link">Library</a></li>
+              <li><a href="blog.html" class="quick-link">Blog</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Support -->
+          <div class="footer-col-support">
+            <h4 class="footer-col-title">Support</h4>
+            <ul class="footer-links-list">
+              <li><a href="documentation.html">📖 Documentation</a></li>
+              <li><a href="support.html">🛠️ Help Center</a></li>
+              <li><a href="faq.html">❓ FAQ</a></li>
+              <li><a href="404.html">⚠️ System 404</a></li>
+              <li><a href="careers.html">💼 Careers</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 4: Contact Info -->
+          <div class="footer-col-contact">
+            <h4 class="footer-col-title">Contact Info</h4>
+            <div class="footer-contact-item">
+              <span class="contact-icon">📍</span>
+              <span>123 Dragon Street, Critical City, CC 12345</span>
+            </div>
+            <div class="footer-contact-item">
+              <span class="contact-icon">📞</span>
+              <span>+1 (234) 567-8900</span>
+            </div>
+            <div class="footer-contact-item">
+              <span class="contact-icon">✉️</span>
+              <span>info@rpgdashboard.com</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 ASR RPG Dashboard. All rights reserved.</p>
+          <p>Powered by ASR | ThemeForest Quality Guaranteed</p>
+        </div>
+      </div>
+    </footer>
+    <script src="storage.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

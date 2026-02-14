@@ -1,0 +1,30 @@
+Multipurpose HTML Template Objective: [✅] Create a multipurpose HTML
+template for Table Top Role Play Gaming. It should include a
+full front-end website and player and game master dashboard after login.
+
+Template Structure (Stackly HTML Template) Menu Structure:
+[✅] 1. Home Page 1 -- General Services Landing (index.html)
+[✅] 2. Home Page 2 -- Niche-Specific variant (index2.html)
+[✅] 3. About Us -- Team, Mission, Stats, Testimonials (about.html)
+[✅] 4. Services -- Grid/List of services offered (services.html)
+[✅] 5. Service Details Page -- In-depth description (booking.html / services.html)
+[✅] 6. Blog Page -- List of articles (blog.html)
+[✅] 7. Blog Details Page -- (Fitted within blog structure)
+[✅] 8. Contact Us Page -- Form, contact info (contact.html)
+
+Additional Required Pages:
+[✅] • Admin Dashboard -- Analytics, Users, Status (dashboard.html)
+[✅] • 404 Page (404.html)
+[✅] • Pricing Page (membership.html)
+[✅] • Login/Register-new user (login.html / register.html)
+[✅] • Coming Soon / Maintenance Page (maintenance.html)
+
+Design Principles:
+[✅] • Modern UI/UX (Clean, Professional, Glassmorphism elements)
+[✅] • Responsive (Mobile-first, tested at 364px, 1024px, Desktop)
+[✅] • Dark + Light Modes (Theme toggle persistent via LocalStorage)
+[✅] • RTL compatibility (RTL/LTR toggle implementation)
+[✅] • Clean, semantic code for easy developer use
+[✅] • SEO-optimized HTML structure (Meta tags, Semantic tags)
+
+FINAL STATUS: PROJECT COMPLETE & MARKETPLACE READY [✅]

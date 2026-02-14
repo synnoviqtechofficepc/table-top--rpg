@@ -1,0 +1,143 @@
+-   [✅] Year must ALWAYS be **2026**
+-   [✅] Branding must be visible in:
+-   [✅] Light mode
+-   [✅] Dark mode
+-   [✅] Footer branding structure must match header branding style
+
+------------------------------------------------------------------------
+
+## 3. REQUIRED PAGE TYPES
+
+Each project MUST include the following page categories\
+(names may vary based on website type):
+
+### Core Pages
+
+-   [✅] Home Page 1
+-   [✅] Home Page 2 (variant layout)
+-   [✅] About
+-   [✅] Primary Listing Page\
+    (Services / Causes / Features / Events / Products)
+-   [✅] Primary Details Page
+-   [✅] Blog / News Listing (OR)
+-   [✅] Blog / News Details
+-   [✅] Contact
+
+### Utility Pages
+
+-   [✅] Login
+-   [✅] Register
+-   [✅] Admin Dashboard (UI only)
+-   [✅] 404 Page
+-   [✅] Maintenance / Coming Soon Page
+
+------------------------------------------------------------------------
+
+## 4. NAVIGATION RULES
+
+-   [✅] Navbar must be aligned at all screen sizes
+-   [✅] Home Page must support dropdown if multiple home variants exist
+-   [✅] Active page must be visually highlighted
+-   [✅] Navbar must work correctly in:
+-   [✅] Desktop
+-   [✅] Mobile
+-   [✅] RTL layout
+-   [✅] No overflow, overlap, or misalignment allowed
+
+------------------------------------------------------------------------
+
+## 5. UI / UX STANDARDS
+
+-   [✅] Modern, professional UI
+-   [✅] Clear typography hierarchy (H1 → H6)
+-   [✅] Consistent font usage across all pages
+-   [✅] Balanced spacing and grid alignment
+-   [✅] No empty or dead sections
+-   [✅] Cards must have equal height where applicable
+-   [✅] CTAs must be aligned consistently
+
+------------------------------------------------------------------------
+
+## 6. RESPONSIVENESS (MANDATORY)
+
+Layouts MUST be verified and corrected at:
+
+-   [✅] 364px (minimum mobile)
+-   [✅] Mobile DevTools (first 3 presets)
+-   [✅] 1024px (tablet)
+-   [✅] Desktop (large screens)
+
+No layout breakage is acceptable.
+
+------------------------------------------------------------------------
+
+## 7. THEME SUPPORT (MANDATORY)
+
+-   [✅] Light Mode: fully readable
+-   [✅] Dark Mode: fully readable
+-   [✅] RTL Mode: fully functional layout
+-   [✅] No invisible text, icons, or buttons
+-   [✅] Theme toggles must not break layout
+
+------------------------------------------------------------------------
+
+## 8. IMAGE RULES
+
+-   [✅] Use only copyright-free images
+-   [✅] CDN or locally hosted images allowed
+-   [✅] No repeated images across sections/pages
+-   [✅] Images must load correctly
+-   [✅] Correct aspect ratios must be maintained
+-   [✅] Meaningful `alt` text required
+
+------------------------------------------------------------------------
+
+## 9. AUTH PAGES RULES
+
+### Login Page
+
+-   [✅] No main navbar
+-   [✅] Brand logo inside auth card
+-   [✅] Logo clickable → Home
+-   [✅] Forgot password link required
+-   [✅] Center-aligned layout
+
+### Register Page
+
+-   [✅] Must exist
+-   [✅] Styled consistently with Login page
+-   [✅] Proper navigation linking
+
+------------------------------------------------------------------------
+
+## 10. FOOTER RULES
+
+-   [✅] Footer must have distinct background
+-   [✅] Footer must not feel empty
+-   [✅] Footer MUST include links to:
+-   [✅] Home
+-   [✅] About
+-   [✅] Primary Listing Page
+-   [✅] Blog
+-   [✅] Contact
+-   [✅] 404 Page (for testing)
+-   [✅] Maintenance Page (for testing)
+
+------------------------------------------------------------------------
+
+## 11. ADMIN DASHBOARD RULES
+
+-   [✅] UI only (no backend logic)
+-   [✅] Must NOT crash
+-   [✅] Charts must render safely
+-   [✅] Dark mode must be readable
+-   [✅] No JavaScript console errors
+-   [✅] Dashboard must be usable and stable
+
+------------------------------------------------------------------------
+
+## 12. FINAL EXECUTION RULE
+
+-   [✅] A task is COMPLETE only when: - All rules above are satisfied - No
+-   [✅] broken layouts - No broken images - No console errors - Fully
+-   [✅] responsive - ThemeForest-level quality achieved

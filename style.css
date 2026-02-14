@@ -1,0 +1,6295 @@
+/* ===== CSS VARIABLES ===== */
+/* ===== RTL (Right-to-Left) SUPPORT - COMPLETE FIX ===== */
+
+/* RTL Mode Active */
+body.rtl-mode {
+  direction: rtl;
+}
+
+/* RTL: Flip entire layout */
+body.rtl-mode .app-layout {
+  direction: rtl;
+}
+
+/* ===== SIDEBAR - RTL FIX ===== */
+
+/* RTL: Sidebar positioning */
+body.rtl-mode .sidebar {
+  left: 0;
+  right: 0;
+  border-bottom: 1px solid var(--dark-border);
+}
+
+/* RTL: Main content margin */
+body.rtl-mode .main-content {
+  margin-right: 0;
+}
+
+/* RTL: Sidebar logo */
+body.rtl-mode .sidebar-logo {
+  flex-direction: row-reverse;
+  gap: 0.75rem;
+}
+
+body.rtl-mode .sidebar-logo .logo-icon {
+  margin-right: 0;
+  margin-left: 0.75rem;
+}
+
+/* RTL: Sidebar header */
+body.rtl-mode .sidebar-header {
+  flex-direction: row-reverse;
+}
+
+/* RTL: Navigation links with proper spacing */
+body.rtl-mode .nav-link {
+  flex-direction: row-reverse;
+  text-align: right;
+  gap: 0.75rem;
+}
+
+body.rtl-mode .nav-icon {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+body.rtl-mode .nav-text {
+  margin-right: 0;
+  margin-left: 0;
+}
+
+/* RTL: Dropdown toggle */
+body.rtl-mode .nav-dropdown-toggle {
+  flex-direction: row; /* Match horizontal nav regardless of RTL for the inner toggle */
+}
+
+body.rtl-mode .nav-dropdown-content {
+  left: 50%;
+  right: auto;
+  transform: translateX(-50%);
+}
+
+body.rtl-mode .dropdown-arrow {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+/* RTL: Theme dropdown options */
+body.rtl-mode .theme-dropdown-option {
+  flex-direction: row-reverse;
+  text-align: right;
+  gap: 0.75rem;
+}
+
+body.rtl-mode .theme-icon {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+body.rtl-mode .theme-name {
+  text-align: right;
+  margin-right: auto;
+  margin-left: 0;
+}
+
+body.rtl-mode .theme-check {
+  margin-right: 0;
+  margin-left: auto;
+}
+
+body.rtl-mode .theme-dropdown-option.active {
+  border-left: none;
+  border-right: 3px solid var(--primary-500);
+}
+
+/* RTL: User profile */
+body.rtl-mode .user-profile {
+  flex-direction: row-reverse;
+  gap: 1rem;
+}
+
+body.rtl-mode .user-avatar {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+body.rtl-mode .user-info {
+  text-align: right;
+}
+
+/* ===== TOP BAR - RTL FIX ===== */
+
+body.rtl-mode .top-bar {
+  flex-direction: row-reverse;
+}
+
+body.rtl-mode .page-title-section {
+  text-align: right;
+}
+
+body.rtl-mode .top-bar-actions {
+  margin-left: 0;
+  margin-right: auto;
+  flex-direction: row-reverse;
+  gap: 1rem;
+}
+
+/* ===== BUTTONS - RTL FIX ===== */
+
+body.rtl-mode .btn {
+  flex-direction: row-reverse;
+  gap: 0.5rem;
+}
+
+body.rtl-mode .btn-icon {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* ===== CARDS - RTL FIX ===== */
+
+/* Campaign cards */
+body.rtl-mode .campaigns-grid,
+body.rtl-mode .characters-grid,
+body.rtl-mode .items-grid {
+  direction: rtl;
+}
+
+body.rtl-mode .campaign-card {
+  text-align: right;
+}
+
+body.rtl-mode .campaign-card-header {
+  text-align: right;
+}
+
+body.rtl-mode .campaign-card-meta {
+  flex-direction: row-reverse;
+  gap: 1rem;
+}
+
+/* Character cards */
+body.rtl-mode .character-card {
+  text-align: right;
+}
+
+body.rtl-mode .character-card-body {
+  text-align: center;
+}
+
+body.rtl-mode .character-stats-row {
+  direction: rtl;
+}
+
+/* ===== FORMS - RTL FIX ===== */
+
+body.rtl-mode .form-group {
+  text-align: right;
+}
+
+body.rtl-mode .form-group label {
+  text-align: right;
+}
+
+body.rtl-mode input,
+body.rtl-mode textarea,
+body.rtl-mode select {
+  text-align: right;
+  direction: rtl;
+}
+
+body.rtl-mode .form-row {
+  direction: rtl;
+}
+
+/* ===== MODAL - RTL FIX ===== */
+
+body.rtl-mode .modal-header {
+  flex-direction: row-reverse;
+  gap: 1rem;
+}
+
+body.rtl-mode .modal-close {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+body.rtl-mode .modal-form {
+  direction: rtl;
+}
+
+/* ===== CHARACTER SHEET - RTL FIX ===== */
+
+body.rtl-mode .character-header-grid {
+  direction: rtl;
+  gap: 2rem;
+}
+
+body.rtl-mode .character-basic-info {
+  text-align: right;
+}
+
+body.rtl-mode .info-row {
+  direction: rtl;
+}
+
+body.rtl-mode .abilities-grid {
+  direction: rtl;
+}
+
+body.rtl-mode .combat-stats-grid {
+  direction: rtl;
+}
+
+body.rtl-mode .skills-grid {
+  direction: rtl;
+}
+
+body.rtl-mode .skill-item {
+  flex-direction: row-reverse;
+  gap: 1rem;
+}
+
+body.rtl-mode .skill-checkbox {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+body.rtl-mode .skill-name {
+  text-align: right;
+  margin-right: auto;
+}
+
+body.rtl-mode .skill-modifier {
+  margin-right: 0;
+}
+
+/* ===== INVENTORY - RTL FIX ===== */
+
+body.rtl-mode .inventory-controls {
+  flex-direction: row-reverse;
+  gap: 1rem;
+}
+
+body.rtl-mode .gold-display {
+  flex-direction: row-reverse;
+  gap: 0.75rem;
+}
+
+body.rtl-mode .inventory-list {
+  direction: rtl;
+}
+
+body.rtl-mode .inventory-item {
+  flex-direction: row-reverse;
+  gap: 1rem;
+}
+
+body.rtl-mode .item-info {
+  text-align: right;
+}
+
+body.rtl-mode .item-actions {
+  flex-direction: row-reverse;
+  gap: 0.5rem;
+}
+
+/* ===== SPELLS - RTL FIX ===== */
+
+body.rtl-mode .spells-list {
+  direction: rtl;
+}
+
+body.rtl-mode .spell-item {
+  text-align: right;
+}
+
+body.rtl-mode .spell-header {
+  flex-direction: row-reverse;
+  gap: 1rem;
+}
+
+/* ===== CAMPAIGN - RTL FIX ===== */
+
+body.rtl-mode .campaign-tabs {
+  flex-direction: row-reverse;
+}
+
+body.rtl-mode .tab-btn {
+  text-align: right;
+}
+
+body.rtl-mode .npc-card,
+body.rtl-mode .quest-card,
+body.rtl-mode .map-card {
+  text-align: right;
+}
+
+body.rtl-mode .card-actions {
+  flex-direction: row-reverse;
+  gap: 0.5rem;
+}
+
+body.rtl-mode .quest-card > div:first-child {
+  flex-direction: row-reverse;
+  gap: 1rem;
+}
+
+/* ===== SESSION - RTL FIX ===== */
+
+body.rtl-mode .session-layout {
+  grid-template-columns: 320px 1fr 340px; /* Adjusted RTL session layout */
+  direction: rtl;
+}
+
+body.rtl-mode .session-left {
+  border-left: 1px solid var(--gray-200);
+  border-right: none;
+}
+
+body.rtl-mode .session-right {
+  border-right: 1px solid var(--gray-200);
+  border-left: none;
+}
+
+body.rtl-mode .session-header {
+  flex-direction: row-reverse;
+}
+
+body.rtl-mode .session-title-section {
+  flex-direction: row-reverse;
+  gap: 1rem;
+}
+
+body.rtl-mode .session-status-badge {
+  flex-direction: row-reverse;
+  gap: 0.5rem;
+}
+
+body.rtl-mode .session-controls {
+  flex-direction: row-reverse;
+  gap: 1rem;
+}
+
+body.rtl-mode .initiative-item {
+  flex-direction: row-reverse;
+}
+
+body.rtl-mode .initiative-header {
+  flex-direction: row-reverse;
+}
+
+body.rtl-mode .log-entry {
+  text-align: right;
+}
+
+body.rtl-mode .log-input-area {
+  flex-direction: row-reverse;
+  gap: 0.5rem;
+}
+
+body.rtl-mode .player-status-header {
+  flex-direction: row-reverse;
+}
+
+body.rtl-mode .hp-controls {
+  flex-direction: row-reverse;
+  gap: 0.5rem;
+}
+
+body.rtl-mode .hp-display {
+  flex-direction: row-reverse;
+  gap: 0.5rem;
+}
+
+body.rtl-mode .dice-grid {
+  direction: rtl;
+}
+
+body.rtl-mode .dice-modifiers {
+  flex-direction: row-reverse;
+  gap: 1rem;
+}
+
+body.rtl-mode .action-button {
+  flex-direction: row-reverse;
+  gap: 0.75rem;
+}
+
+body.rtl-mode .action-icon {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+body.rtl-mode .map-controls {
+  left: 1.5rem;
+  right: auto;
+}
+
+/* ===== LIBRARY - RTL FIX ===== */
+
+body.rtl-mode .library-grid {
+  direction: rtl;
+}
+
+body.rtl-mode .library-item {
+  text-align: right;
+}
+
+body.rtl-mode .item-header {
+  flex-direction: row-reverse;
+  gap: 1rem;
+}
+
+body.rtl-mode .item-stats {
+  flex-direction: row-reverse;
+  gap: 1rem;
+}
+
+body.rtl-mode .category-tabs {
+  flex-direction: row-reverse;
+}
+
+body.rtl-mode .category-tab {
+  flex-direction: row-reverse;
+  gap: 0.5rem;
+}
+
+/* ===== SETTINGS - RTL FIX ===== */
+
+body.rtl-mode .setting-item {
+  flex-direction: row-reverse;
+}
+
+body.rtl-mode .setting-info {
+  text-align: right;
+}
+
+body.rtl-mode .setting-control {
+  margin-left: 0;
+  margin-right: 2rem;
+}
+
+body.rtl-mode .theme-options {
+  direction: rtl;
+}
+
+body.rtl-mode .stats-grid {
+  direction: rtl;
+}
+
+body.rtl-mode .profile-avatar-section {
+  flex-direction: row-reverse;
+  gap: 2rem;
+}
+
+body.rtl-mode .avatar-actions {
+  text-align: right;
+}
+
+/* ===== LANDING PAGE - RTL FIX ===== */
+
+body.rtl-mode .landing-nav {
+  flex-direction: row-reverse;
+}
+
+body.rtl-mode .landing-logo {
+  flex-direction: row-reverse;
+  gap: 0.75rem;
+}
+
+body.rtl-mode .nav-links {
+  flex-direction: row-reverse;
+  gap: 2rem;
+}
+
+body.rtl-mode .nav-actions {
+  flex-direction: row-reverse;
+  gap: 1rem;
+}
+
+body.rtl-mode .hero-content {
+  text-align: right;
+}
+
+body.rtl-mode .hero-cta {
+  flex-direction: row-reverse;
+  gap: 1rem;
+}
+
+body.rtl-mode .hero-stats {
+  direction: rtl;
+}
+
+body.rtl-mode .stat-item {
+  text-align: center;
+}
+
+body.rtl-mode .features-grid {
+  direction: rtl;
+}
+
+body.rtl-mode .feature-card {
+  text-align: right;
+}
+
+body.rtl-mode .feature-icon-wrapper {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+body.rtl-mode .feature-list {
+  text-align: right;
+  padding-right: 0;
+  padding-left: 1.5rem;
+}
+
+body.rtl-mode .how-it-works-steps {
+  direction: rtl;
+}
+
+body.rtl-mode .step-card {
+  text-align: right;
+}
+
+body.rtl-mode .step-number {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+body.rtl-mode .footer-content {
+  direction: rtl;
+}
+
+body.rtl-mode .footer-columns {
+  direction: rtl;
+}
+
+body.rtl-mode .footer-column {
+  text-align: right;
+}
+
+/* ===== PLAYER/SESSION CARDS - RTL FIX ===== */
+
+body.rtl-mode .player-card {
+  flex-direction: row-reverse;
+}
+
+body.rtl-mode .player-info {
+  flex-direction: row-reverse;
+  gap: 1rem;
+}
+
+body.rtl-mode .player-details {
+  text-align: right;
+}
+
+body.rtl-mode .session-item {
+  flex-direction: row-reverse;
+}
+
+body.rtl-mode .session-info {
+  text-align: right;
+}
+
+body.rtl-mode .session-card {
+  text-align: right;
+}
+
+body.rtl-mode .session-meta {
+  flex-direction: row-reverse;
+  gap: 1.5rem;
+}
+
+body.rtl-mode .campaign-list-item {
+  flex-direction: row-reverse;
+}
+
+body.rtl-mode .campaign-list-info {
+  text-align: right;
+}
+
+/* ===== TOAST NOTIFICATIONS - RTL FIX ===== */
+
+body.rtl-mode .toast {
+  flex-direction: row-reverse;
+  gap: 1rem;
+}
+
+body.rtl-mode .toast-container {
+  left: 20px;
+  right: auto;
+}
+
+body.rtl-mode .toast-content {
+  text-align: right;
+}
+
+/* RTL Animation for toast */
+@keyframes toastSlideInRTL {
+  from {
+    transform: translateX(-400px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+body.rtl-mode .toast {
+  animation: toastSlideInRTL 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* ===== RADIO/CHECKBOX GROUPS - RTL FIX ===== */
+
+body.rtl-mode .radio-group {
+  flex-direction: row-reverse;
+}
+
+body.rtl-mode .radio-label {
+  flex-direction: row-reverse;
+  gap: 0.5rem;
+}
+
+body.rtl-mode .radio-custom {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* ===== INVITE SECTION - RTL FIX ===== */
+
+body.rtl-mode .invite-section {
+  text-align: right;
+}
+
+body.rtl-mode .invite-code {
+  direction: ltr; /* Keep code LTR for readability */
+}
+
+/* ===== ENSURE NO ELEMENT CLASHING ===== */
+
+/* Add consistent spacing to prevent clashing */
+body.rtl-mode .nav-link > * {
+  flex-shrink: 0;
+}
+
+body.rtl-mode .theme-dropdown-option > * {
+  flex-shrink: 0;
+}
+
+/* Prevent icon overflow */
+body.rtl-mode .nav-icon,
+body.rtl-mode .theme-icon {
+  min-width: 1.5rem;
+  text-align: center;
+}
+
+/* Ensure text doesn't overflow into icons */
+body.rtl-mode .nav-text,
+body.rtl-mode .theme-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ===== RESPONSIVE - RTL FIX ===== */
+
+@media (max-width: 1024px) {
+  body.rtl-mode .main-content {
+    margin-right: 0;
+  }
+
+  body.rtl-mode .session-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== TEXT ALIGNMENT CONSISTENCY ===== */
+
+body.rtl-mode [class*="-title"],
+body.rtl-mode [class*="-label"],
+body.rtl-mode [class*="-name"] {
+  text-align: right;
+}
+
+body.rtl-mode [class*="-description"],
+body.rtl-mode [class*="-subtitle"] {
+  text-align: right;
+}
+
+/* RTL: Text direction for specific languages */
+body.rtl-mode[lang="ar"],
+body.rtl-mode[lang="he"],
+body.rtl-mode[lang="fa"],
+body.rtl-mode[lang="ur"] {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+/* ===== BASE NAVIGATION LINK STYLES ===== */
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  padding: 0.875rem 1rem;
+  gap: 0.75rem;
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  border-radius: var(--radius-md);
+  transition: all 0.2s ease;
+  margin: 0.25rem 0.5rem;
+}
+
+.nav-link:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.nav-link.active {
+  background: rgba(99, 102, 241, 0.2);
+  color: white;
+}
+
+.nav-icon {
+  font-size: 1.25rem;
+  flex-shrink: 0;
+  min-width: 1.5rem;
+  text-align: center;
+}
+
+.nav-text {
+  flex: none; /* Don't shrink labels in horizontal nav */
+  white-space: nowrap;
+  font-size: 0.9rem; /* Reduced for more horizontal space */
+}
+/* ===== CONSOLIDATED SITE FOOTER (BIKEFIX STYLE) ===== */
+:root {
+  --footer-bg: #111827;
+  --footer-green: #2ecc71;
+  --footer-text: #ffffff;
+  --footer-text-muted: #9ca3af;
+  --footer-link-hover: #2ecc71;
+  --footer-column-gap: 3rem;
+}
+
+.site-footer {
+  background-color: var(--footer-bg);
+  color: var(--footer-text);
+  padding: 5rem 0 2rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  width: 100%;
+}
+
+.site-footer .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+  gap: var(--footer-column-gap);
+  margin-bottom: 4rem;
+}
+
+.footer-col-brand .footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--footer-green);
+  text-decoration: none;
+  margin-bottom: 1.5rem;
+}
+
+.footer-col-brand .footer-description {
+  color: var(--footer-text-muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  max-width: 280px;
+}
+
+.footer-social-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.social-icon:hover {
+  background-color: var(--footer-green);
+  transform: translateY(-5px) scale(1.1);
+  box-shadow: 0 10px 20px rgba(46, 204, 113, 0.3);
+}
+
+.social-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.footer-col-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--footer-green);
+  margin-bottom: 2rem;
+  position: relative;
+  display: inline-block;
+  text-align: left;
+}
+
+.footer-col-title::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 30px;
+  height: 2px;
+  background-color: var(--footer-green);
+}
+
+.footer-links-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links-list li {
+  margin-bottom: 1rem;
+}
+
+.footer-links-list a {
+  color: var(--footer-text-muted) !important;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.footer-links-list a:hover {
+  color: var(--footer-green) !important;
+  padding-left: 5px;
+}
+
+/* Bullet icon style for Quick Links */
+.footer-links-list a.quick-link::before {
+  content: '>';
+  color: var(--footer-green);
+  font-weight: bold;
+  font-size: 0.8rem;
+}
+
+.footer-contact-item {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  color: var(--footer-text-muted);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.footer-contact-item .contact-icon {
+  color: var(--footer-green);
+  font-size: 1.1rem;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.footer-bottom {
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  text-align: center;
+}
+
+.footer-bottom p {
+  color: var(--footer-text-muted);
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+}
+
+/* RTL ADJUSTMENTS */
+body.rtl-mode .site-footer {
+  direction: rtl;
+}
+
+body.rtl-mode .footer-col-title {
+  text-align: right;
+}
+
+body.rtl-mode .footer-col-title::after {
+  left: auto;
+  right: 0;
+}
+
+body.rtl-mode .footer-links-list a:hover {
+  padding-left: 0;
+  padding-right: 5px;
+}
+
+body.rtl-mode .footer-links-list a.quick-link::before {
+  content: '<';
+}
+
+/* Responsiveness */
+@media (max-width: 1024px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  
+  .site-footer {
+    padding: 3rem 0 1.5rem 0;
+  }
+}
+
+
+/* ===== ENSURE FOOTER STAYS AT BOTTOM ===== */
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-layout {
+  display: flex;
+  flex: 1;
+  flex-direction: row;
+  background: var(--bg-secondary); /* Prevent body background bleed */
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 100vh;
+  background: var(--bg-secondary); /* Prevent body background bleed */
+}
+
+.content-wrapper {
+  flex: 1;
+}
+
+/* For pages without app-layout */
+.landing-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+/* Add to Light Theme Fixes section or Footer section */
+body.theme-light .app-footer,
+body.theme-light .app-footer a,
+body.theme-light .app-footer h4,
+body.theme-light .footer-brand,
+body.theme-light .footer-tagline,
+body.theme-light .footer-copyright,
+body.theme-light .footer-legal a,
+body.theme-light .footer-theme-indicator,
+body.theme-light .site-footer,
+body.theme-light .site-footer .footer-col-title,
+body.theme-light .site-footer .footer-description,
+body.theme-light .site-footer .footer-contact-item,
+body.theme-light .site-footer .footer-links-list a,
+body.theme-light .site-footer .footer-bottom p {
+  color: inherit; /* Reset to follow light theme defaults where needed */
+}
+
+body.theme-light .site-footer {
+  background: #f8fafc !important;
+  color: var(--gray-800) !important;
+  border-top: 1px solid var(--border-color);
+}
+
+body.theme-light .site-footer .footer-col-title {
+  color: var(--primary-600) !important;
+}
+
+body.theme-light .site-footer .footer-col-title::after {
+  background-color: var(--primary-600) !important;
+}
+
+body.theme-light .site-footer .footer-description,
+body.theme-light .site-footer .footer-contact-item,
+body.theme-light .site-footer .footer-links-list a,
+body.theme-light .site-footer .footer-bottom p {
+  color: var(--gray-600) !important;
+}
+
+body.theme-light .site-footer .footer-links-list a:hover {
+  color: var(--primary-600) !important;
+}
+
+body.theme-light .site-footer .social-icon {
+  background-color: var(--gray-200);
+  color: var(--gray-600);
+}
+
+body.theme-light .site-footer .social-icon:hover {
+  background-color: var(--primary-600);
+  color: white;
+}
+
+body.theme-light .site-footer .footer-logo .logo-text {
+  color: var(--primary-600);
+}
+
+body.theme-light .app-footer {
+  background: white !important; /* Force white background to cover any potential violet */
+  color: var(--gray-900) !important;
+}
+/* ===== COMPLETE THEME SYSTEM ===== */
+
+/* Light Theme (Default) */
+/* Light Theme (Default) */
+:root,
+body.theme-light {
+  /* Primary Colors */
+  --primary-500: #6366f1;
+  --primary-600: #4f46e5;
+  --primary-700: #4338ca;
+  --primary-50: #eef2ff;
+  --primary-100: #e0e7ff;
+
+  --secondary-500: #8b5cf6;
+  --secondary-600: #7c3aed;
+
+  --success-500: #10b981;
+  --success-600: #059669;
+
+  --danger-500: #ef4444;
+  --danger-600: #dc2626;
+
+  --warning-500: #f59e0b;
+  --warning-600: #d97706;
+
+  --info-500: #3b82f6;
+  --info-600: #2563eb;
+
+  /* Gray Scale */
+  --gray-50: #f9fafb;
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --gray-300: #d1d5db;
+  --gray-400: #9ca3af;
+  --gray-500: #6b7280;
+  --gray-600: #4b5563;
+  --gray-700: #374151;
+  --gray-800: #1f2937;
+  --gray-900: #111827;
+
+  /* Semantic Colors */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f9fafb;
+  --bg-tertiary: #f3f4f6;
+
+  --text-primary: #111827;
+  --text-secondary: #6b7280;
+  --text-tertiary: #9ca3af;
+
+  --border-color: #e5e7eb;
+  --border-hover: #d1d5db;
+
+  /* Dark Sidebar */
+  --dark-bg: #0f172a;
+  --dark-surface: #1e293b;
+  --dark-border: #334155;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+/* Dark Theme */
+body.theme-dark {
+  /* Dark Theme - IMPROVED TEXT VISIBILITY */
+  /* Text - BRIGHTER for better visibility */
+  --text-primary: #f8fafc !important;
+  --text-secondary: #e2e8f0 !important;
+  --text-tertiary: #cbd5e1 !important;
+
+  /* Gray Scale */
+  --gray-50: #0f172a;
+  --gray-100: #1e293b;
+  --gray-200: #334155;
+  --gray-300: #475569;
+  --gray-400: #64748b;
+  --gray-500: #94a3b8;
+  --gray-600: #cbd5e1;
+  --gray-700: #e2e8f0;
+  --gray-800: #f1f5f9;
+  --gray-900: #f8fafc;
+
+  /* Backgrounds */
+  --bg-primary: #1e293b;
+  --bg-secondary: #0f172a;
+  --bg-tertiary: #020617;
+
+  /* Borders */
+  --border-color: #334155;
+  --border-hover: #475569;
+}
+
+/* Ocean Blue Theme */
+body.theme-blue {
+  /* Ocean Blue Theme - IMPROVED TEXT VISIBILITY */
+  /* Text - DARKER for better contrast on blue backgrounds */
+  --text-primary: #0c4a6e !important;
+  --text-secondary: #075985 !important;
+  --text-tertiary: #0369a1 !important;
+
+  /* Gray Scale */
+  --gray-50: #f0f9ff;
+  --gray-100: #e0f2fe;
+  --gray-200: #bae6fd;
+  --gray-300: #7dd3fc;
+  --gray-400: #38bdf8;
+  --gray-500: #0ea5e9;
+  --gray-600: #0284c7;
+  --gray-700: #0369a1;
+  --gray-800: #075985;
+  --gray-900: #0c4a6e;
+
+  /* Backgrounds */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f0f9ff;
+  --bg-tertiary: #e0f2fe;
+
+  /* Borders */
+  --border-color: #bae6fd;
+  --border-hover: #7dd3fc;
+}
+/* ===== LANDING PAGE - TEXT VISIBILITY FIX (ALL THEMES) ===== */
+
+/* Landing page always has gradient background, so text should always be white/light */
+.landing-page .landing-nav,
+.landing-page .hero-section,
+.landing-page .landing-footer {
+  color: white !important;
+}
+
+/* Navigation bar */
+.landing-nav {
+  background: rgba(15, 23, 42, 0.8) !important;
+  backdrop-filter: blur(10px);
+}
+
+.landing-logo {
+  color: white !important;
+}
+
+.landing-logo .logo-icon {
+  color: white !important;
+}
+
+.landing-logo h2 {
+  color: white !important;
+}
+
+.nav-links a {
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.nav-links a:hover {
+  color: white !important;
+}
+
+/* Login/Register buttons in nav */
+.nav-actions .btn {
+  color: white !important;
+}
+
+.nav-actions .btn-ghost {
+  color: white !important;
+  border-color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.nav-actions .btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border-color: white !important;
+}
+
+.nav-actions .btn-primary {
+  background: var(--primary-500) !important;
+  color: white !important;
+}
+
+/* Hero section text - always white */
+.hero-title {
+  color: white !important;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.hero-subtitle {
+  color: rgba(255, 255, 255, 0.95) !important;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.hero-stats .stat-number {
+  color: white !important;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.hero-stats .stat-label {
+  color: rgba(255, 255, 255, 0.9) !important;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* CTA Section text */
+.cta-section {
+  color: white !important;
+}
+
+.cta-title {
+  color: white !important;
+}
+
+.cta-subtitle {
+  color: rgba(255, 255, 255, 0.95) !important;
+}
+
+/* Footer */
+.landing-footer {
+  background: rgba(15, 23, 42, 0.95) !important;
+  color: white !important;
+}
+
+.landing-footer h3,
+.landing-footer h4,
+.landing-footer p,
+.landing-footer a {
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.landing-footer a:hover {
+  color: var(--primary-500) !important;
+}
+
+/* ===== LIGHT THEME SPECIFIC - LANDING PAGE ===== */
+
+/* Keep landing page text white even in light theme */
+body.theme-light .landing-page .landing-nav,
+body.theme-light .landing-page .hero-section,
+body.theme-light .landing-page .landing-footer {
+  color: white !important;
+}
+
+body.theme-light .landing-logo h2 {
+  color: white !important;
+}
+
+body.theme-light .nav-links a {
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+
+body.theme-light .hero-title,
+body.theme-light .hero-subtitle,
+body.theme-light .stat-number,
+body.theme-light .stat-label {
+  color: white !important;
+}
+
+body.theme-light .cta-title,
+body.theme-light .cta-subtitle {
+  color: white !important;
+}
+
+body.theme-light .landing-footer * {
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+
+/* Features and How It Works sections - can have dark text on white background */
+.features-section,
+.how-it-works-section {
+  background: white !important;
+}
+
+body.theme-light .features-section,
+body.theme-light .how-it-works-section {
+  background: white !important;
+}
+
+body.theme-light .section-title {
+  color: var(--gray-900) !important;
+}
+
+body.theme-light .section-subtitle {
+  color: var(--gray-600) !important;
+}
+
+body.theme-light .feature-card {
+  background: white !important;
+  border-color: var(--gray-200) !important;
+}
+
+body.theme-light .feature-title {
+  color: var(--gray-900) !important;
+}
+
+body.theme-light .feature-description {
+  color: var(--gray-600) !important;
+}
+
+body.theme-light .feature-list li {
+  color: var(--gray-700) !important;
+}
+
+body.theme-light .step-card {
+  background: white !important;
+  border-color: var(--gray-200) !important;
+}
+
+body.theme-light .step-card h3 {
+  color: var(--gray-900) !important;
+}
+
+body.theme-light .step-card p {
+  color: var(--gray-600) !important;
+}
+
+/* ===== DARK THEME - LANDING PAGE ===== */
+
+body.theme-dark .landing-page {
+  background: linear-gradient(-45deg, #020617, #0f172a, #1e293b, #334155);
+}
+
+body.theme-dark .landing-nav {
+  background: rgba(2, 6, 23, 0.9) !important;
+}
+
+body.theme-dark .features-section {
+  background: var(--bg-secondary) !important;
+}
+
+body.theme-dark .how-it-works-section {
+  background: var(--bg-primary) !important;
+}
+
+body.theme-dark .feature-card {
+  background: var(--bg-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+body.theme-dark .feature-card h3,
+body.theme-dark .feature-card p,
+body.theme-dark .feature-list li {
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .step-card {
+  background: var(--bg-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+body.theme-dark .step-card h3,
+body.theme-dark .step-card p {
+  color: var(--text-primary) !important;
+}
+
+/* ===== BLUE THEME - LANDING PAGE ===== */
+
+body.theme-blue .landing-page {
+  background: linear-gradient(-45deg, #0c4a6e, #075985, #0369a1, #0ea5e9);
+}
+
+body.theme-blue .landing-nav {
+  background: rgba(12, 74, 110, 0.9) !important;
+}
+
+body.theme-blue .hero-title,
+body.theme-blue .hero-subtitle,
+body.theme-blue .stat-number,
+body.theme-blue .stat-label,
+body.theme-blue .cta-title,
+body.theme-blue .cta-subtitle {
+  color: white !important;
+  text-shadow: 0 2px 10px rgba(12, 74, 110, 0.4);
+}
+
+body.theme-blue .features-section {
+  background: var(--bg-secondary) !important;
+}
+
+body.theme-blue .how-it-works-section {
+  background: white !important;
+}
+
+body.theme-blue .feature-card {
+  background: white !important;
+}
+
+body.theme-blue .step-card {
+  background: white !important;
+}
+
+body.theme-blue .section-title {
+  color: var(--text-primary) !important;
+}
+
+body.theme-blue .section-subtitle,
+body.theme-blue .feature-description,
+body.theme-blue .feature-list li {
+  color: var(--text-secondary) !important;
+}
+/* ===== FORCE LANDING PAGE HEADER TO BE VISIBLE ===== */
+
+/* Logo section - ALWAYS white */
+.landing-logo,
+.sidebar-logo {
+  color: white !important;
+}
+
+.landing-logo h2,
+.sidebar-logo h2 {
+  color: white !important;
+  opacity: 1 !important;
+}
+
+.landing-logo .logo-icon,
+.sidebar-logo .logo-icon {
+  color: white !important;
+  opacity: 1 !important;
+}
+
+/* Navigation links - ALWAYS visible */
+.landing-nav .nav-links a {
+  color: rgba(255, 255, 255, 0.9) !important;
+  opacity: 1 !important;
+}
+
+.landing-nav .nav-links a:hover {
+  color: white !important;
+}
+
+/* Navigation buttons - ALWAYS visible */
+.landing-nav .nav-actions .btn {
+  opacity: 1 !important;
+}
+
+.landing-nav .btn-ghost {
+  color: white !important;
+  border-color: rgba(255, 255, 255, 0.5) !important;
+  background: transparent !important;
+}
+
+.landing-nav .btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border-color: white !important;
+  color: white !important;
+}
+
+.landing-nav .btn-primary {
+  background: var(--primary-500) !important;
+  color: white !important;
+}
+
+.landing-nav .btn-primary:hover {
+  background: var(--primary-600) !important;
+}
+
+/* Force all landing page navigation to be visible in ALL themes */
+body.theme-light .landing-logo,
+body.theme-dark .landing-logo,
+body.theme-blue .landing-logo {
+  color: white !important;
+}
+
+body.theme-light .landing-logo h2,
+body.theme-dark .landing-logo h2,
+body.theme-blue .landing-logo h2 {
+  color: white !important;
+}
+
+body.theme-light .nav-links a,
+body.theme-dark .nav-links a,
+body.theme-blue .nav-links a {
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+
+body.theme-light .nav-actions .btn-ghost,
+body.theme-dark .nav-actions .btn-ghost,
+body.theme-blue .nav-actions .btn-ghost {
+  color: white !important;
+  border-color: rgba(255, 255, 255, 0.5) !important;
+}
+/* ===== SIDEBAR NAVIGATION DROPDOWN ===== */
+
+.nav-dropdown {
+  position: relative;
+}
+
+.nav-dropdown-toggle {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dropdown-arrow {
+  font-size: 0.75rem;
+  margin-left: auto;
+  transition: transform 0.3s ease;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.nav-dropdown-toggle:hover .dropdown-arrow {
+  color: white;
+}
+
+.nav-dropdown.open .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+/* Dropdown content */
+.nav-dropdown-content {
+  position: absolute;
+  top: 100%;
+  left: 50%; /* Center relative to toggle button */
+  transform: translateX(-50%);
+  min-width: 200px;
+  max-height: 0;
+  overflow: hidden;
+  z-index: 2000; /* Extremely high to stay above content */
+  transition:
+    max-height 0.3s ease,
+    padding 0.3s ease;
+  background: var(--dark-bg);
+  border-radius: var(--radius-md);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  margin-top: 0.5rem;
+}
+
+.nav-dropdown.open .nav-dropdown-content {
+  max-height: 300px;
+  padding: 0.5rem 0;
+}
+
+/* Theme dropdown options */
+.theme-dropdown-option {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  background: transparent;
+  border: none;
+  color: rgba(255, 255, 255, 0.7);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-radius: var(--radius-md);
+  margin: 0.25rem 0.5rem;
+  position: relative;
+}
+
+.theme-dropdown-option:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.theme-dropdown-option.active {
+  background: rgba(99, 102, 241, 0.3);
+  color: white;
+  border-left: 3px solid var(--primary-500);
+}
+
+.theme-icon {
+  font-size: 1.25rem;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+.theme-name {
+  flex: 1;
+  text-align: left;
+  font-weight: 500;
+}
+
+.theme-check {
+  opacity: 0;
+  color: var(--success-500);
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.theme-dropdown-option.active .theme-check {
+  opacity: 1;
+}
+
+/* Smooth slide animation */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.nav-dropdown.open .theme-dropdown-option {
+  animation: slideDown 0.3s ease;
+}
+
+.nav-dropdown.open .theme-dropdown-option:nth-child(1) {
+  animation-delay: 0.05s;
+}
+
+.nav-dropdown.open .theme-dropdown-option:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.nav-dropdown.open .theme-dropdown-option:nth-child(3) {
+  animation-delay: 0.15s;
+}
+
+/* RTL Mode adjustments */
+body.rtl-mode .nav-dropdown-toggle {
+  flex-direction: row-reverse;
+}
+
+body.rtl-mode .dropdown-arrow {
+  margin-right: auto;
+  margin-left: 0;
+}
+
+body.rtl-mode .theme-dropdown-option {
+  flex-direction: row-reverse;
+}
+
+body.rtl-mode .theme-name {
+  text-align: right;
+}
+
+body.rtl-mode .theme-dropdown-option.active {
+  border-left: none;
+  border-right: 3px solid var(--primary-500);
+}
+
+/* Mobile responsive */
+@media (max-width: 1024px) {
+  .nav-dropdown-content {
+    margin: 0 0.25rem 0.25rem 0.25rem;
+  }
+
+  .theme-dropdown-option {
+    padding: 0.75rem 0.75rem;
+    margin: 0.125rem 0.25rem;
+  }
+}
+
+/* Ensure dropdown stays within sidebar */
+.sidebar-nav {
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* Scrollbar styling for sidebar */
+.sidebar-nav::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar-nav::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.sidebar-nav::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 3px;
+}
+
+.sidebar-nav::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+/* ===== SIDEBAR LOGO - ALWAYS VISIBLE (ALL THEMES) ===== */
+
+/* Sidebar always has dark background, so text must always be white */
+.sidebar,
+.sidebar * {
+  color: white !important;
+}
+
+/* Sidebar logo - FORCE WHITE TEXT */
+.sidebar-logo,
+.sidebar-logo * {
+  color: white !important;
+  opacity: 1 !important;
+}
+
+.sidebar-logo h2 {
+  color: white !important;
+  opacity: 1 !important;
+}
+
+.sidebar-logo .logo-icon {
+  color: white !important;
+  opacity: 1 !important;
+}
+
+/* Sidebar header - ALWAYS WHITE */
+.sidebar-header,
+.sidebar-header * {
+  color: white !important;
+}
+
+/* Navigation links - WHITE/SEMI-TRANSPARENT */
+.sidebar .nav-link {
+  color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+  color: white !important;
+}
+
+.sidebar .nav-icon {
+  color: inherit !important;
+}
+
+.sidebar .nav-text {
+  color: inherit !important;
+}
+
+/* User profile section - WHITE */
+.sidebar .user-profile,
+.sidebar .user-profile * {
+  color: white !important;
+}
+
+.sidebar .user-name {
+  color: white !important;
+}
+
+.sidebar .user-role {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Appearance section - WHITE */
+.sidebar .sidebar-appearance,
+.sidebar .sidebar-appearance * {
+  color: white !important;
+}
+
+.sidebar .appearance-header {
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.sidebar .appearance-title {
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+
+/* RTL toggle text */
+.sidebar #rtlToggleText {
+  color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.sidebar .nav-link:hover #rtlToggleText {
+  color: white !important;
+}
+
+/* ===== FORCE SIDEBAR TO ALWAYS BE DARK (ALL THEMES) ===== */
+
+/* Sidebar background - ALWAYS DARK */
+.sidebar {
+  background: var(--dark-bg) !important;
+}
+
+body.theme-light .sidebar {
+  background: #0f172a !important;
+}
+
+body.theme-dark .sidebar {
+  background: #020617 !important;
+}
+
+body.theme-blue .sidebar {
+  background: #0c4a6e !important;
+}
+
+/* ===== OVERRIDE ANY THEME-SPECIFIC CONFLICTS ===== */
+
+body.theme-light .sidebar,
+body.theme-light .sidebar *,
+body.theme-dark .sidebar,
+body.theme-dark .sidebar *,
+body.theme-blue .sidebar,
+body.theme-blue .sidebar * {
+  color: white !important;
+}
+
+body.theme-light .sidebar-logo h2,
+body.theme-dark .sidebar-logo h2,
+body.theme-blue .sidebar-logo h2 {
+  color: white !important;
+}
+
+body.theme-light .sidebar-logo .logo-icon,
+body.theme-dark .sidebar-logo .logo-icon,
+body.theme-blue .sidebar-logo .logo-icon {
+  color: white !important;
+}
+
+body.theme-light .sidebar .nav-link,
+body.theme-dark .sidebar .nav-link,
+body.theme-blue .sidebar .nav-link {
+  color: rgba(255, 255, 255, 0.7) !important;
+}
+
+body.theme-light .sidebar .nav-link:hover,
+body.theme-light .sidebar .nav-link.active,
+body.theme-dark .sidebar .nav-link:hover,
+body.theme-dark .sidebar .nav-link.active,
+body.theme-blue .sidebar .nav-link:hover,
+body.theme-blue .sidebar .nav-link.active {
+  color: white !important;
+}
+
+body.theme-light .sidebar .user-name,
+body.theme-dark .sidebar .user-name,
+body.theme-blue .sidebar .user-name {
+  color: white !important;
+}
+
+body.theme-light .sidebar .user-role,
+body.theme-dark .sidebar .user-role,
+body.theme-blue .sidebar .user-role {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+body.theme-light .sidebar .appearance-title,
+body.theme-dark .sidebar .appearance-title,
+body.theme-blue .sidebar .appearance-title {
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+
+/* ===== SIDEBAR FOOTER - ALWAYS WHITE ===== */
+
+.sidebar-footer,
+.sidebar-footer * {
+  color: white !important;
+}
+
+body.theme-light .sidebar-footer,
+body.theme-light .sidebar-footer *,
+body.theme-dark .sidebar-footer,
+body.theme-dark .sidebar-footer *,
+body.theme-blue .sidebar-footer,
+body.theme-blue .sidebar-footer * {
+  color: white !important;
+}
+
+/* ===== HAMBURGER MENU ICON - ALWAYS VISIBLE ===== */
+
+.sidebar-toggle,
+.sidebar-toggle * {
+  color: white !important;
+}
+
+.hamburger,
+.hamburger::before,
+.hamburger::after {
+  background: white !important;
+}
+/* ===== LOGIN/REGISTER MODALS - ALL THEMES ===== */
+
+/* Modal container */
+.modal-container {
+  background: white !important;
+  color: var(--gray-900) !important;
+}
+
+body.theme-light .modal-container {
+  background: white !important;
+}
+
+body.theme-dark .modal-container {
+  background: var(--bg-primary) !important;
+}
+
+body.theme-blue .modal-container {
+  background: white !important;
+}
+
+/* Modal header */
+.modal-header h2 {
+  color: var(--gray-900) !important;
+}
+
+body.theme-dark .modal-header h2 {
+  color: var(--text-primary) !important;
+}
+
+/* Modal form labels */
+.modal-form label {
+  color: var(--gray-700) !important;
+}
+
+body.theme-dark .modal-form label {
+  color: var(--text-primary) !important;
+}
+
+/* Modal inputs */
+.modal-form input {
+  background: white !important;
+  color: var(--gray-900) !important;
+  border-color: var(--gray-300) !important;
+}
+
+body.theme-dark .modal-form input {
+  background: var(--bg-secondary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+/* Modal footer */
+.modal-footer {
+  color: var(--gray-600) !important;
+}
+
+body.theme-dark .modal-footer {
+  color: var(--text-secondary) !important;
+}
+
+.modal-footer a {
+  color: var(--primary-600) !important;
+}
+
+/* Radio group labels */
+.radio-label {
+  color: var(--gray-900) !important;
+}
+
+body.theme-dark .radio-label {
+  color: var(--text-primary) !important;
+}
+
+.radio-label span {
+  color: inherit !important;
+}
+/* ===== NUCLEAR FIX - LANDING PAGE VISIBILITY ===== */
+
+/* Force everything in landing page header to be white */
+.landing-page .landing-nav * {
+  color: white !important;
+}
+
+.landing-page .landing-nav .btn * {
+  color: white !important;
+}
+
+.landing-page .landing-nav .btn-primary {
+  background: var(--primary-500) !important;
+}
+
+/* Force logo to be white */
+.landing-logo * {
+  color: white !important;
+}
+
+/* Force all hero text to be white */
+.landing-page .hero-section * {
+  color: white !important;
+}
+
+.landing-page .hero-section .btn {
+  color: white !important;
+}
+
+/* Override any theme-specific settings for landing page */
+body.theme-light .landing-page .landing-nav *,
+body.theme-light .landing-page .hero-section *,
+body.theme-dark .landing-page .landing-nav *,
+body.theme-dark .landing-page .hero-section *,
+body.theme-blue .landing-page .landing-nav *,
+body.theme-blue .landing-page .hero-section * {
+  color: white !important;
+}
+/* ===== LIGHT THEME - TEXT VISIBILITY IN WHITE BOXES/CARDS ===== */
+
+/* Light theme: White backgrounds should have DARK text */
+body.theme-light {
+  color: var(--gray-900) !important;
+}
+
+/* All cards and white containers in light theme */
+body.theme-light .card,
+body.theme-light .modal-container,
+body.theme-light .settings-section,
+body.theme-light .campaign-form,
+body.theme-light .campaign-header,
+body.theme-light .content-section,
+body.theme-light .library-content,
+body.theme-light .library-header,
+body.theme-light .character-header-section,
+body.theme-light .ability-scores-section,
+body.theme-light .combat-stats-section,
+body.theme-light .skills-section,
+body.theme-light .inventory-section,
+body.theme-light .spells-section,
+body.theme-light .notes-section,
+body.theme-light .session-left,
+body.theme-light .session-right,
+body.theme-light .combat-log-section,
+body.theme-light .map-section,
+body.theme-light .top-bar {
+  background: white !important;
+  color: var(--gray-900) !important;
+}
+
+/* Headings in light theme */
+body.theme-light h1,
+body.theme-light h2,
+body.theme-light h3,
+body.theme-light h4,
+body.theme-light h5,
+body.theme-light h6,
+body.theme-light .section-title,
+body.theme-light .settings-section-title,
+body.theme-light .page-title,
+body.theme-light .campaign-card-title,
+body.theme-light .character-card-name,
+body.theme-light .card-title,
+body.theme-light .item-title,
+body.theme-light .initiative-title,
+body.theme-light .setting-label {
+  color: var(--gray-900) !important;
+}
+
+/* Paragraphs and descriptions */
+body.theme-light p,
+body.theme-light .page-subtitle,
+body.theme-light .card-description,
+body.theme-light .campaign-card-description,
+body.theme-light .character-card-class,
+body.theme-light .setting-description,
+body.theme-light .item-description {
+  color: var(--gray-600) !important;
+}
+
+/* Labels */
+body.theme-light label,
+body.theme-light .form-group label,
+body.theme-light .stat-label,
+body.theme-light .ability-label,
+body.theme-light .quick-stat-label {
+  color: var(--gray-700) !important;
+}
+
+/* ===== CHARACTER PAGE - LIGHT THEME FIX ===== */
+
+/* Character name input */
+body.theme-light .character-name-input {
+  color: var(--gray-900) !important;
+  border-color: var(--gray-300) !important;
+}
+
+/* Info row inputs */
+body.theme-light .info-row input {
+  color: var(--gray-900) !important;
+  background: white !important;
+  border-color: var(--gray-300) !important;
+}
+
+/* Ability cards - keep gradient background, white text is OK */
+body.theme-light .ability-card {
+  background: linear-gradient(
+    135deg,
+    var(--primary-500),
+    var(--secondary-500)
+  ) !important;
+}
+
+body.theme-light .ability-label,
+body.theme-light .ability-score-input,
+body.theme-light .ability-modifier {
+  color: white !important;
+}
+
+/* Stat boxes */
+body.theme-light .stat-box {
+  background: var(--gray-50) !important;
+  border-color: var(--gray-200) !important;
+}
+
+body.theme-light .stat-label {
+  color: var(--gray-600) !important;
+}
+
+body.theme-light .stat-input,
+body.theme-light .stat-value {
+  color: var(--primary-600) !important;
+}
+
+/* HP inputs */
+body.theme-light .hp-input {
+  color: var(--primary-600) !important;
+  border-color: var(--gray-300) !important;
+}
+
+/* Skills */
+body.theme-light .skill-item {
+  background: var(--gray-50) !important;
+  border-color: var(--gray-200) !important;
+}
+
+body.theme-light .skill-name {
+  color: var(--gray-900) !important;
+}
+
+body.theme-light .skill-modifier {
+  color: var(--primary-600) !important;
+}
+
+/* Inventory */
+body.theme-light .inventory-item {
+  background: var(--gray-50) !important;
+  border-color: var(--gray-200) !important;
+}
+
+body.theme-light .item-name {
+  color: var(--gray-900) !important;
+}
+
+body.theme-light .item-details {
+  color: var(--gray-600) !important;
+}
+
+/* Gold display */
+body.theme-light .gold-display {
+  background: linear-gradient(135deg, #fbbf24, #f59e0b) !important;
+  color: white !important;
+}
+
+body.theme-light .gold-input {
+  color: white !important;
+}
+
+/* Spells */
+body.theme-light .spell-item {
+  background: var(--gray-50) !important;
+  border-color: var(--gray-200) !important;
+}
+
+body.theme-light .spell-name {
+  color: var(--primary-600) !important;
+}
+
+body.theme-light .spell-level {
+  background: var(--primary-500) !important;
+  color: white !important;
+}
+
+body.theme-light .spell-description {
+  color: var(--gray-700) !important;
+}
+
+/* Notes textarea */
+body.theme-light .notes-textarea {
+  background: white !important;
+  color: var(--gray-900) !important;
+  border-color: var(--gray-300) !important;
+}
+
+/* ===== CAMPAIGN PAGE - LIGHT THEME FIX ===== */
+
+/* Campaign header */
+body.theme-light .campaign-header {
+  background: white !important;
+}
+
+body.theme-light .campaign-header input,
+body.theme-light .campaign-header textarea {
+  color: var(--gray-900) !important;
+  border-color: var(--gray-300) !important;
+}
+
+/* Campaign tabs */
+body.theme-light .tab-btn {
+  color: var(--gray-600) !important;
+}
+
+body.theme-light .tab-btn:hover,
+body.theme-light .tab-btn.active {
+  color: var(--primary-600) !important;
+}
+
+/* Campaign form */
+body.theme-light .campaign-form {
+  background: white !important;
+}
+
+/* Stat boxes in campaign */
+body.theme-light .stat-box .stat-value {
+  color: var(--primary-600) !important;
+}
+
+/* NPC cards */
+body.theme-light .npc-card {
+  background: white !important;
+  border-color: var(--gray-200) !important;
+}
+
+body.theme-light .npc-card h3 {
+  color: var(--gray-900) !important;
+}
+
+body.theme-light .npc-card p {
+  color: var(--gray-600) !important;
+}
+
+/* Quest cards */
+body.theme-light .quest-card {
+  background: white !important;
+  border-color: var(--gray-200) !important;
+}
+
+body.theme-light .quest-card h3 {
+  color: var(--gray-900) !important;
+}
+
+body.theme-light .quest-card p {
+  color: var(--gray-600) !important;
+}
+
+body.theme-light .quest-status {
+  opacity: 1 !important;
+}
+
+body.theme-light .quest-status.active {
+  background: #dbeafe !important;
+  color: #1e40af !important;
+}
+
+body.theme-light .quest-status.completed {
+  background: #d1fae5 !important;
+  color: #065f46 !important;
+}
+
+/* Map cards */
+body.theme-light .map-card {
+  background: white !important;
+  border-color: var(--gray-200) !important;
+}
+
+body.theme-light .map-card h3 {
+  color: var(--gray-900) !important;
+}
+
+body.theme-light .map-card p {
+  color: var(--gray-600) !important;
+}
+
+/* Player cards */
+body.theme-light .player-card {
+  background: white !important;
+  border-color: var(--gray-200) !important;
+}
+
+body.theme-light .player-details h4 {
+  color: var(--gray-900) !important;
+}
+
+body.theme-light .player-details p {
+  color: var(--gray-600) !important;
+}
+
+/* Invite section */
+body.theme-light .invite-section {
+  background: var(--gray-50) !important;
+  border-color: var(--gray-300) !important;
+}
+
+body.theme-light .invite-section p {
+  color: var(--gray-600) !important;
+}
+
+body.theme-light .invite-code {
+  background: white !important;
+  color: var(--primary-600) !important;
+  border-color: var(--primary-500) !important;
+}
+
+/* Session history */
+body.theme-light .session-card {
+  background: white !important;
+  border-color: var(--gray-200) !important;
+}
+
+body.theme-light .session-card h4 {
+  color: var(--gray-900) !important;
+}
+
+body.theme-light .session-meta {
+  color: var(--gray-600) !important;
+}
+
+/* ===== DASHBOARD - LIGHT THEME FIX ===== */
+
+/* Campaign cards on dashboard */
+body.theme-light .campaign-card {
+  background: white !important;
+  border-color: var(--gray-200) !important;
+}
+
+body.theme-light .campaign-card-title {
+  color: var(--gray-900) !important;
+}
+
+body.theme-light .campaign-card-description {
+  color: var(--gray-600) !important;
+}
+
+body.theme-light .campaign-card-meta {
+  color: var(--gray-600) !important;
+}
+
+/* Character cards on dashboard */
+body.theme-light .character-card {
+  background: white !important;
+}
+
+body.theme-light .character-card-name {
+  color: var(--gray-900) !important;
+}
+
+body.theme-light .character-card-class {
+  color: var(--gray-600) !important;
+}
+
+body.theme-light .character-stat-label {
+  color: var(--gray-500) !important;
+}
+
+body.theme-light .character-stat-value {
+  color: var(--primary-600) !important;
+}
+
+/* Session items */
+body.theme-light .session-item {
+  background: white !important;
+  border-color: var(--gray-200) !important;
+}
+
+body.theme-light .session-info h4 {
+  color: var(--gray-900) !important;
+}
+
+body.theme-light .session-date {
+  color: var(--primary-600) !important;
+}
+
+/* Campaign list items */
+body.theme-light .campaign-list-item {
+  background: white !important;
+  border-color: var(--gray-200) !important;
+}
+
+body.theme-light .campaign-list-info h4 {
+  color: var(--gray-900) !important;
+}
+
+body.theme-light .campaign-list-info p {
+  color: var(--gray-600) !important;
+}
+
+/* ===== SESSION PAGE - LIGHT THEME FIX ===== */
+
+/* Initiative tracker */
+body.theme-light .initiative-item {
+  background: var(--gray-50) !important;
+  color: var(--gray-900) !important;
+  border-color: var(--gray-200) !important;
+}
+
+body.theme-light .initiative-item .initiative-name,
+body.theme-light .initiative-item .initiative-value {
+  color: var(--gray-900) !important;
+}
+
+body.theme-light .initiative-item.active {
+  background: var(--primary-500) !important;
+  color: white !important;
+}
+
+body.theme-light .initiative-item.active .initiative-name,
+body.theme-light .initiative-item.active .initiative-value {
+  color: white !important;
+}
+
+/* Player status */
+body.theme-light .player-status-item {
+  background: var(--gray-50) !important;
+}
+
+body.theme-light .player-name {
+  color: var(--gray-900) !important;
+}
+
+body.theme-light .player-hp-text {
+  color: var(--gray-600) !important;
+}
+
+/* Combat log */
+body.theme-light .log-entry {
+  color: var(--gray-900) !important;
+  border-color: var(--gray-100) !important;
+}
+
+body.theme-light .log-timestamp {
+  color: var(--gray-500) !important;
+}
+
+body.theme-light .log-input {
+  background: white !important;
+  color: var(--gray-900) !important;
+  border-color: var(--gray-300) !important;
+}
+
+/* Quick stats */
+body.theme-light .quick-stat-card {
+  background: var(--gray-50) !important;
+}
+
+body.theme-light .quick-stat-label {
+  color: var(--gray-600) !important;
+}
+
+body.theme-light .quick-stat-value,
+body.theme-light .hp-current {
+  color: var(--gray-900) !important;
+}
+
+body.theme-light .hp-max {
+  color: var(--gray-600) !important;
+}
+
+/* Dice roller */
+body.theme-light .dice-result-box {
+  background: var(--gray-50) !important;
+}
+
+body.theme-light .dice-result-number {
+  color: var(--primary-600) !important;
+}
+
+body.theme-light .dice-result-label {
+  color: var(--gray-600) !important;
+}
+
+body.theme-light .dice-button {
+  background: white !important;
+  border-color: var(--primary-500) !important;
+  color: var(--primary-600) !important;
+}
+
+/* ===== LIBRARY PAGE - LIGHT THEME FIX ===== */
+
+body.theme-light .library-item {
+  background: white !important;
+  border-color: var(--gray-200) !important;
+}
+
+body.theme-light .library-item .item-title {
+  color: var(--gray-900) !important;
+}
+
+body.theme-light .library-item .item-description {
+  color: var(--gray-600) !important;
+}
+
+body.theme-light .stat-tag {
+  background: white !important;
+  color: var(--gray-600) !important;
+  border-color: var(--gray-200) !important;
+}
+
+body.theme-light .category-tab {
+  background: white !important;
+  color: var(--gray-900) !important;
+  border-color: var(--gray-200) !important;
+}
+
+body.theme-light .category-tab.active {
+  background: var(--primary-500) !important;
+  color: white !important;
+}
+
+body.theme-light .search-bar {
+  background: white !important;
+  color: var(--gray-900) !important;
+  border-color: var(--gray-300) !important;
+}
+
+/* ===== SETTINGS PAGE - LIGHT THEME FIX ===== */
+
+body.theme-light .settings-section {
+  background: white !important;
+}
+
+body.theme-light .settings-section-title {
+  color: var(--gray-900) !important;
+}
+
+body.theme-light .setting-label {
+  color: var(--gray-900) !important;
+}
+
+body.theme-light .setting-description {
+  color: var(--gray-600) !important;
+}
+
+body.theme-light .stat-card {
+  background: var(--gray-50) !important;
+}
+
+body.theme-light .stat-card .stat-value {
+  color: var(--primary-600) !important;
+}
+
+body.theme-light .stat-card .stat-label {
+  color: var(--gray-600) !important;
+}
+
+body.theme-light .theme-option {
+  background: white !important;
+  border-color: var(--gray-200) !important;
+}
+
+body.theme-light .theme-option div {
+  color: var(--gray-900) !important;
+}
+
+/* ===== INPUTS - LIGHT THEME FIX ===== */
+
+body.theme-light input[type="text"],
+body.theme-light input[type="email"],
+body.theme-light input[type="password"],
+body.theme-light input[type="number"],
+body.theme-light textarea,
+body.theme-light select {
+  background: white !important;
+  color: var(--gray-900) !important;
+  border-color: var(--gray-300) !important;
+}
+
+body.theme-light input::placeholder,
+body.theme-light textarea::placeholder {
+  color: var(--gray-400) !important;
+}
+
+body.theme-light input:focus,
+body.theme-light textarea:focus,
+body.theme-light select:focus {
+  border-color: var(--primary-500) !important;
+}
+
+/* ===== MODALS - LIGHT THEME FIX ===== */
+
+body.theme-light .modal-container {
+  background: white !important;
+}
+
+body.theme-light .modal-header h2 {
+  color: var(--gray-900) !important;
+}
+
+body.theme-light .modal-form label {
+  color: var(--gray-700) !important;
+}
+
+body.theme-light .modal-footer {
+  color: var(--gray-600) !important;
+}
+
+body.theme-light .modal-footer a {
+  color: var(--primary-600) !important;
+}
+
+/* Site Footer for Landing Page */
+.landing-page .site-footer {
+  background-color: var(--footer-bg) !important;
+}
+
+/* ===== EMPTY STATES - LIGHT THEME FIX ===== */
+
+body.theme-light .empty-state-title {
+  color: var(--gray-900) !important;
+}
+
+body.theme-light .empty-state-message {
+  color: var(--gray-600) !important;
+}
+
+/* ===== BADGES - LIGHT THEME FIX ===== */
+
+body.theme-light .badge,
+body.theme-light .item-badge,
+body.theme-light .spell-level {
+  opacity: 1 !important;
+}
+
+body.theme-light .item-badge.badge-spell {
+  background: #dbeafe !important;
+  color: #1e40af !important;
+}
+
+body.theme-light .item-badge.badge-item {
+  background: #fef3c7 !important;
+  color: #92400e !important;
+}
+
+body.theme-light .item-badge.badge-monster {
+  background: #fee2e2 !important;
+  color: #991b1b !important;
+}
+
+body.theme-light .item-badge.badge-rule {
+  background: #d1fae5 !important;
+  color: #065f46 !important;
+}
+
+/* ===== MAKE ABSOLUTELY SURE ALL TEXT IS VISIBLE ===== */
+
+body.theme-light
+  .card
+  *:not(.btn):not(.btn *):not(.ability-card):not(.ability-card *),
+body.theme-light .settings-section *:not(.btn):not(.btn *),
+body.theme-light .campaign-form *:not(.btn):not(.btn *) {
+  color: inherit !important;
+}
+
+body.theme-light
+  span:not(.btn):not(.btn *):not(.ability-card):not(.ability-card *):not(
+    .gold-display
+  ):not(.gold-display *) {
+  color: inherit !important;
+  body.theme-light .app-footer {
+    background: white !important;
+    color: var(--gray-900) !important;
+    border-top-color: var(--gray-200) !important;
+  }
+
+  body.theme-light .footer-brand,
+  body.theme-light .footer-column h4,
+  body.theme-light .footer-theme-indicator {
+    color: var(--gray-900) !important;
+  }
+
+  body.theme-light .footer-tagline,
+  body.theme-light .footer-copyright,
+  body.theme-light .footer-legal .separator {
+    color: var(--gray-600) !important;
+  }
+
+  body.theme-light .footer-column a,
+  body.theme-light .footer-legal a {
+    color: var(--gray-600) !important;
+  }
+
+  body.theme-light .footer-column a:hover,
+  body.theme-light .footer-legal a:hover {
+    color: var(--primary-600) !important;
+  }
+
+  body.theme-light .footer-bottom {
+    background: var(--gray-50) !important;
+    border-top-color: var(--gray-200) !important;
+  }
+}
+/* ===== FIX: DARK THEME TEXT ON WHITE BACKGROUNDS ===== */
+
+/* When dark theme is active, white backgrounds should have DARK text */
+body.theme-dark .card,
+body.theme-dark .modal-container,
+body.theme-dark .settings-section,
+body.theme-dark .campaign-form,
+body.theme-dark .content-section,
+body.theme-dark .library-content,
+body.theme-dark .library-header,
+body.theme-dark .campaign-header,
+body.theme-dark .character-header-section,
+body.theme-dark .ability-scores-section,
+body.theme-dark .combat-stats-section,
+body.theme-dark .skills-section,
+body.theme-dark .inventory-section,
+body.theme-dark .spells-section,
+body.theme-dark .notes-section,
+body.theme-dark .session-left,
+body.theme-dark .session-right,
+body.theme-dark .combat-log-section,
+body.theme-dark .map-section,
+body.theme-dark .top-bar,
+body.theme-dark .feature-card,
+body.theme-dark .step-card {
+  /* Keep dark backgrounds, NOT white */
+  background: var(--bg-primary) !important;
+}
+
+/* All text INSIDE these containers should be light colored */
+body.theme-dark .card *:not(.btn):not(.btn *),
+body.theme-dark .modal-container *:not(.btn):not(.btn *),
+body.theme-dark .settings-section *:not(.btn):not(.btn *),
+body.theme-dark .campaign-form *:not(.btn):not(.btn *),
+body.theme-dark .library-content *:not(.btn):not(.btn *),
+body.theme-dark .library-header *:not(.btn):not(.btn *),
+body.theme-dark .top-bar *:not(.btn):not(.btn *),
+body.theme-dark
+  .session-left
+  *:not(.btn):not(.btn *):not(.initiative-item.active):not(
+    .initiative-item.active *
+  ),
+body.theme-dark .session-right *:not(.btn):not(.btn *),
+body.theme-dark .combat-log-section *:not(.btn):not(.btn *) {
+  color: var(--text-primary) !important;
+}
+
+/* Headings in white/light containers */
+body.theme-dark .card h1,
+body.theme-dark .card h2,
+body.theme-dark .card h3,
+body.theme-dark .card h4,
+body.theme-dark .card h5,
+body.theme-dark .card h6,
+body.theme-dark .modal-container h1,
+body.theme-dark .modal-container h2,
+body.theme-dark .modal-container h3,
+body.theme-dark .settings-section h2,
+body.theme-dark .settings-section h3,
+body.theme-dark .campaign-header h2,
+body.theme-dark .section-title,
+body.theme-dark .settings-section-title,
+body.theme-dark .page-title,
+body.theme-dark .initiative-title {
+  color: var(--text-primary) !important;
+}
+
+/* Paragraphs and descriptions */
+body.theme-dark .card p,
+body.theme-dark .modal-container p,
+body.theme-dark .settings-section p,
+body.theme-dark .page-subtitle,
+body.theme-dark .setting-description,
+body.theme-dark .card-description {
+  color: var(--text-secondary) !important;
+}
+
+/* Labels */
+body.theme-dark label,
+body.theme-dark .form-group label,
+body.theme-dark .setting-label,
+body.theme-dark .stat-label {
+  color: var(--text-primary) !important;
+}
+
+/* Input fields - CRITICAL FIX */
+body.theme-dark input[type="text"],
+body.theme-dark input[type="email"],
+body.theme-dark input[type="password"],
+body.theme-dark input[type="number"],
+body.theme-dark textarea,
+body.theme-dark select {
+  background: var(--gray-100) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+body.theme-dark input::placeholder,
+body.theme-dark textarea::placeholder {
+  color: var(--text-tertiary) !important;
+}
+
+/* Character sheet specific */
+body.theme-dark .character-name-input {
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .info-row input {
+  color: var(--text-primary) !important;
+}
+
+/* Stat boxes */
+body.theme-dark .stat-box,
+body.theme-dark .quick-stat-card {
+  background: var(--bg-secondary) !important;
+}
+
+body.theme-dark .stat-input,
+body.theme-dark .stat-value,
+body.theme-dark .quick-stat-value {
+  color: var(--text-primary) !important;
+}
+
+/* Campaign cards, character cards */
+body.theme-dark .campaign-card,
+body.theme-dark .character-card,
+body.theme-dark .npc-card,
+body.theme-dark .quest-card,
+body.theme-dark .map-card,
+body.theme-dark .library-item {
+  background: var(--bg-primary) !important;
+}
+
+body.theme-dark .campaign-card-title,
+body.theme-dark .character-card-name,
+body.theme-dark .card-title,
+body.theme-dark .item-title {
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .campaign-card-description,
+body.theme-dark .character-card-class,
+body.theme-dark .item-description {
+  color: var(--text-secondary) !important;
+}
+
+/* Skill items, inventory items */
+body.theme-dark .skill-item,
+body.theme-dark .inventory-item,
+body.theme-dark .spell-item,
+body.theme-dark .player-status-item {
+  background: var(--bg-secondary) !important;
+}
+
+body.theme-dark .skill-name,
+body.theme-dark .item-name,
+body.theme-dark .player-name {
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .item-details,
+body.theme-dark .player-hp-text {
+  color: var(--text-secondary) !important;
+}
+
+/* Initiative tracker */
+body.theme-dark .initiative-item {
+  background: var(--bg-secondary) !important;
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .initiative-item .initiative-name,
+body.theme-dark .initiative-item .initiative-value {
+  color: var(--text-primary) !important;
+}
+
+/* Initiative active state - keep white text */
+body.theme-dark .initiative-item.active {
+  background: var(--primary-500) !important;
+  color: white !important;
+}
+
+body.theme-dark .initiative-item.active .initiative-name,
+body.theme-dark .initiative-item.active .initiative-value {
+  color: white !important;
+}
+
+/* Log entries */
+body.theme-dark .log-entry,
+body.theme-dark .log-timestamp {
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .log-input {
+  background: var(--gray-100) !important;
+  color: var(--text-primary) !important;
+}
+
+/* Library items */
+body.theme-dark .library-item .item-title {
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .library-item .item-description {
+  color: var(--text-secondary) !important;
+}
+
+/* Category tabs */
+body.theme-dark .category-tab {
+  background: var(--bg-secondary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+body.theme-dark .category-tab.active {
+  background: var(--primary-500) !important;
+  color: white !important;
+}
+
+/* Campaign tabs */
+body.theme-dark .tab-btn {
+  color: var(--text-secondary) !important;
+}
+
+body.theme-dark .tab-btn:hover,
+body.theme-dark .tab-btn.active {
+  color: var(--primary-500) !important;
+}
+
+/* Search bar */
+body.theme-dark .search-bar {
+  background: var(--bg-secondary) !important;
+  color: var(--text-primary) !important;
+}
+
+/* Session history */
+body.theme-dark .session-card,
+body.theme-dark .session-item {
+  background: var(--bg-primary) !important;
+}
+
+body.theme-dark .session-card h4,
+body.theme-dark .session-info h4 {
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .session-meta,
+body.theme-dark .session-date {
+  color: var(--text-secondary) !important;
+}
+
+/* Player list */
+body.theme-dark .player-card {
+  background: var(--bg-primary) !important;
+}
+
+body.theme-dark .player-details h4 {
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .player-details p {
+  color: var(--text-secondary) !important;
+}
+
+/* Invite section */
+body.theme-dark .invite-section {
+  background: var(--bg-secondary) !important;
+  border-color: var(--border-color) !important;
+}
+
+body.theme-dark .invite-section p {
+  color: var(--text-secondary) !important;
+}
+
+body.theme-dark .invite-code {
+  background: var(--bg-primary) !important;
+  color: var(--primary-500) !important;
+  border-color: var(--primary-500) !important;
+}
+
+/* Stats grid */
+body.theme-dark .stat-card {
+  background: var(--bg-secondary) !important;
+}
+
+body.theme-dark .stat-card .stat-value {
+  color: var(--primary-500) !important;
+}
+
+body.theme-dark .stat-card .stat-label {
+  color: var(--text-secondary) !important;
+}
+
+/* Theme options in settings */
+body.theme-dark .theme-option {
+  background: var(--bg-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+body.theme-dark .theme-option div {
+  color: var(--text-primary) !important;
+}
+
+/* Danger zone */
+body.theme-dark .danger-zone {
+  background: rgba(239, 68, 68, 0.1) !important;
+  border-color: rgba(239, 68, 68, 0.3) !important;
+}
+
+body.theme-dark .danger-zone-title {
+  color: var(--danger-500) !important;
+}
+
+body.theme-dark .danger-zone-description {
+  color: var(--text-primary) !important;
+}
+
+/* Empty states */
+body.theme-dark .empty-state-icon {
+  opacity: 0.5;
+}
+
+body.theme-dark .empty-state-title {
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .empty-state-message {
+  color: var(--text-secondary) !important;
+}
+
+/* Make sure HP bars and progress bars are visible */
+body.theme-dark .hp-bar-container {
+  background: var(--gray-200) !important;
+}
+
+/* Notes textarea */
+body.theme-dark .notes-textarea {
+  background: var(--bg-secondary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+/* Detail modal content */
+body.theme-dark .detail-content {
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .detail-title {
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .detail-label {
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .detail-text {
+  color: var(--text-secondary) !important;
+}
+
+/* Spell level badges, item badges */
+body.theme-dark .spell-level,
+body.theme-dark .item-badge,
+body.theme-dark .badge {
+  opacity: 1 !important;
+}
+
+/* Fix quest status badges */
+body.theme-dark .quest-status.active {
+  background: rgba(59, 130, 246, 0.2) !important;
+  color: #60a5fa !important;
+}
+
+body.theme-dark .quest-status.completed {
+  background: rgba(16, 185, 129, 0.2) !important;
+  color: #34d399 !important;
+}
+
+/* Campaign card meta */
+body.theme-dark .campaign-card-meta span {
+  color: var(--text-secondary) !important;
+}
+
+/* Make absolutely sure ALL text in containers is visible */
+body.theme-dark .settings-section span,
+body.theme-dark .campaign-form span,
+body.theme-dark .library-content span,
+body.theme-dark .modal-container span {
+  color: inherit !important;
+}
+/* ===== FIX: BLUE THEME TEXT VISIBILITY ===== */
+
+body.theme-blue .card,
+body.theme-blue .modal-container,
+body.theme-blue .settings-section,
+body.theme-blue .campaign-form,
+body.theme-blue .library-content,
+body.theme-blue .top-bar,
+body.theme-blue .session-left,
+body.theme-blue .session-right,
+body.theme-blue .combat-log-section {
+  background: white !important;
+}
+
+body.theme-blue .card *:not(.btn):not(.btn *),
+body.theme-blue .modal-container *:not(.btn):not(.btn *),
+body.theme-blue .settings-section *:not(.btn):not(.btn *) {
+  color: var(--text-primary) !important;
+}
+
+body.theme-blue input,
+body.theme-blue textarea,
+body.theme-blue select {
+  background: white !important;
+  color: var(--text-primary) !important;
+}
+
+body.theme-blue .stat-box,
+body.theme-blue .skill-item,
+body.theme-blue .inventory-item,
+body.theme-blue .campaign-card,
+body.theme-blue .library-item {
+  background: var(--bg-secondary) !important;
+}
+
+body.theme-blue .category-tab {
+  background: white !important;
+  color: var(--text-primary) !important;
+}
+
+body.theme-blue .search-bar {
+  background: white !important;
+  color: var(--text-primary) !important;
+}
+/* ===== APPLY THEME TO ALL ELEMENTS ===== */
+
+/* Body & Main Layout */
+body {
+  background: var(--bg-tertiary);
+  color: var(--text-primary) !important;
+}
+
+/* Main Content Areas */
+.main-content {
+  background: var(--bg-secondary);
+}
+
+.app-container,
+.app-layout {
+  background: var(--bg-secondary);
+}
+
+/* Sidebar - Always Dark */
+.sidebar {
+  background: var(--dark-bg) !important;
+  color: white !important;
+}
+
+.sidebar * {
+  color: white !important;
+}
+
+.sidebar .nav-link {
+  color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+  color: white !important;
+}
+
+.sidebar-header h2,
+.user-name,
+.user-role {
+  color: white !important;
+}
+
+/* Top Bar */
+.top-bar {
+  background: var(--bg-primary);
+  border-color: var(--border-color);
+}
+
+.page-title {
+  color: var(--text-primary) !important;
+}
+
+.page-subtitle {
+  color: var(--text-secondary) !important;
+}
+
+/* All White Backgrounds */
+.settings-section,
+.campaign-form,
+.content-section,
+.library-content,
+.library-header,
+.campaign-header,
+.character-sheet-container > div,
+.card,
+.modal-container,
+.session-left,
+.session-right,
+.combat-log-section,
+.map-section {
+  background: var(--bg-primary) !important;
+  border-color: var(--border-color);
+}
+
+/* Text Elements */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.section-title,
+.settings-section-title,
+.campaign-card-title,
+.character-card-name,
+.card-title,
+.item-title,
+.modal-header h2,
+.detail-title,
+.feature-title,
+.step-card h3,
+.initiative-title,
+.setting-label,
+.library-item .item-title {
+  color: var(--text-primary) !important;
+}
+
+p,
+.card-description,
+.campaign-card-description,
+.feature-description,
+.setting-description,
+.item-description,
+.detail-text,
+.character-card-class,
+.step-card p {
+  color: var(--text-secondary) !important;
+}
+
+label,
+.form-group label,
+.stat-label,
+.ability-label,
+.quick-stat-label {
+  color: var(--text-primary) !important;
+}
+
+/* Input Fields */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+textarea,
+select,
+.search-bar,
+.log-input {
+  background: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--text-tertiary) !important;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--primary-500) !important;
+}
+
+/* Cards */
+.stat-box,
+.quick-stat-card,
+.skill-item,
+.inventory-item,
+.spell-item,
+.npc-card,
+.quest-card,
+.map-card,
+.player-card,
+.session-item,
+.campaign-list-item,
+.library-item,
+.action-card,
+.feature-card {
+  background: var(--bg-secondary) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+.stat-value,
+.quick-stat-value,
+.character-stat-value {
+  color: var(--primary-600) !important;
+}
+
+/* Specific Dark Mode Text Fixes */
+body.theme-dark .landing-nav {
+  background: rgba(2, 6, 23, 0.9);
+}
+
+body.theme-dark .hero-title,
+body.theme-dark .hero-subtitle,
+body.theme-dark .section-title,
+body.theme-dark .section-subtitle,
+body.theme-dark .cta-title,
+body.theme-dark .cta-subtitle {
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .feature-card {
+  background: var(--bg-primary) !important;
+}
+
+body.theme-dark .feature-card h3,
+body.theme-dark .feature-card p,
+body.theme-dark .feature-list li {
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .how-it-works-section,
+body.theme-dark .features-section {
+  background: var(--bg-secondary);
+}
+
+/* Ocean Blue Theme Specifics */
+body.theme-blue .landing-page {
+  background: linear-gradient(-45deg, #0c4a6e, #075985, #0369a1, #0ea5e9);
+}
+
+body.theme-blue .hero-title,
+body.theme-blue .hero-subtitle,
+body.theme-blue .stat-number,
+body.theme-blue .stat-label {
+  color: white !important;
+}
+
+/* Buttons - Keep Original Colors */
+.btn-primary {
+  background: var(--primary-500) !important;
+  color: white !important;
+}
+
+.btn-primary:hover {
+  background: var(--primary-600) !important;
+}
+
+.btn-secondary {
+  background: var(--gray-500) !important;
+  color: white !important;
+}
+
+.btn-danger {
+  background: var(--danger-500) !important;
+  color: white !important;
+  white-space: nowrap;
+}
+
+.btn-success {
+  background: var(--success-500) !important;
+  color: white !important;
+}
+
+/* Session Specific */
+.session-header {
+  background: var(--dark-bg) !important;
+  color: white !important;
+}
+
+.session-header * {
+  color: white !important;
+}
+
+.initiative-item,
+.player-status-item {
+  background: var(--bg-secondary) !important;
+  color: var(--text-primary) !important;
+}
+
+.initiative-item.active {
+  background: var(--primary-500) !important;
+  color: white !important;
+}
+
+.log-entry {
+  color: var(--text-primary) !important;
+}
+
+/* Character Sheet Specific */
+.ability-card {
+  color: white !important;
+}
+
+.ability-label,
+.ability-score-input,
+.ability-modifier {
+  color: white !important;
+}
+
+.character-name-input {
+  color: var(--text-primary) !important;
+}
+
+/* Campaign Tabs */
+.tab-btn {
+  color: var(--text-secondary) !important;
+}
+
+.tab-btn:hover,
+.tab-btn.active {
+  color: var(--primary-600) !important;
+}
+
+/* Library */
+.category-tab {
+  background: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+.category-tab.active {
+  background: var(--primary-500) !important;
+  color: white !important;
+}
+
+/* Settings Theme Options */
+.theme-option {
+  background: var(--bg-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+.theme-option div {
+  color: var(--text-primary) !important;
+}
+
+/* Make sure skill names, item names are visible */
+.skill-name,
+.item-name,
+.item-info,
+.player-name,
+.campaign-list-info h4,
+.npc-card h3,
+.quest-card h3 {
+  color: var(--text-primary) !important;
+}
+
+/* Footer */
+.landing-footer {
+  background: var(--dark-bg);
+  color: white !important;
+}
+
+.landing-footer * {
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.landing-footer a {
+  color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.landing-footer a:hover {
+  color: var(--primary-500) !important;
+}
+
+/* Toast notifications - keep original colors */
+.toast {
+  background: white !important;
+  color: var(--gray-900) !important;
+}
+
+body.theme-dark .toast {
+  background: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
+}
+/* ===== SESSION PAGE - DICE ROLLER FIX (DARK THEME) ===== */
+
+/* Dice result box */
+body.theme-dark .dice-result-box {
+  background: var(--bg-secondary) !important;
+  border: 2px solid var(--border-color) !important;
+}
+
+/* Dice result number - CRITICAL FIX */
+body.theme-dark .dice-result-number {
+  color: var(--text-primary) !important;
+}
+
+/* Dice result label */
+body.theme-dark .dice-result-label {
+  color: var(--text-secondary) !important;
+}
+
+/* Dice result text (when no roll yet) */
+body.theme-dark .dice-result-box p {
+  color: var(--text-secondary) !important;
+}
+
+/* Dice buttons */
+body.theme-dark .dice-button {
+  background: var(--bg-primary) !important;
+  border-color: var(--primary-500) !important;
+  color: var(--primary-500) !important;
+}
+
+body.theme-dark .dice-button:hover {
+  background: var(--primary-500) !important;
+  color: white !important;
+}
+
+/* Critical success (natural 20) */
+body.theme-dark .critical-success {
+  color: var(--success-500) !important;
+  text-shadow:
+    0 0 10px rgba(52, 211, 153, 0.8),
+    0 0 20px rgba(52, 211, 153, 0.6),
+    0 0 30px rgba(52, 211, 153, 0.4) !important;
+}
+
+/* Critical fail (natural 1) */
+body.theme-dark .critical-fail {
+  color: var(--danger-500) !important;
+  text-shadow:
+    0 0 10px rgba(248, 113, 113, 0.8),
+    0 0 20px rgba(248, 113, 113, 0.6) !important;
+}
+
+/* Quick actions section */
+body.theme-dark .quick-actions-section {
+  background: var(--bg-primary) !important;
+}
+
+body.theme-dark .quick-actions-section h3 {
+  color: var(--text-primary) !important;
+}
+
+/* Dice section title */
+body.theme-dark .dice-section {
+  background: var(--bg-primary) !important;
+}
+
+body.theme-dark .dice-section h3 {
+  color: var(--text-primary) !important;
+}
+
+/* Dice grid */
+body.theme-dark .dice-grid {
+  opacity: 1 !important;
+}
+
+/* Make sure all text in right panel is visible */
+body.theme-dark .session-right * {
+  opacity: 1 !important;
+}
+/* ===== COMPLETE TEXT VISIBILITY FIX ===== */
+
+/* Force all text to be visible - CRITICAL */
+body * {
+  color: inherit;
+}
+
+/* Primary Text Elements - Maximum Priority */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--text-primary) !important;
+  opacity: 1 !important;
+}
+
+p,
+span,
+div,
+label,
+a,
+li,
+td,
+th {
+  opacity: 1 !important;
+}
+
+/* ===== LANDING PAGE TEXT ===== */
+
+.hero-title {
+  color: white !important;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.hero-subtitle {
+  color: rgba(255, 255, 255, 0.95) !important;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.stat-number {
+  color: white !important;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.stat-label {
+  color: rgba(255, 255, 255, 0.9) !important;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Feature Section */
+.section-title {
+  color: var(--text-primary) !important;
+}
+
+.section-subtitle {
+  color: var(--text-secondary) !important;
+}
+
+.feature-title {
+  color: var(--text-primary) !important;
+}
+
+.feature-description {
+  color: var(--text-secondary) !important;
+}
+
+.feature-list li {
+  color: var(--text-secondary) !important;
+}
+
+/* How It Works */
+.step-card h3 {
+  color: var(--text-primary) !important;
+}
+
+.step-card p {
+  color: var(--text-secondary) !important;
+}
+
+/* CTA Section */
+.cta-title {
+  color: white !important;
+}
+
+.cta-subtitle {
+  color: rgba(255, 255, 255, 0.95) !important;
+}
+
+/* ===== DASHBOARD TEXT ===== */
+
+.page-title {
+  color: var(--text-primary) !important;
+}
+
+.page-subtitle {
+  color: var(--text-secondary) !important;
+}
+
+.action-card h3,
+.action-card p {
+  color: var(--text-primary) !important;
+}
+
+.campaign-card-title {
+  color: var(--text-primary) !important;
+}
+
+.campaign-card-description {
+  color: var(--text-secondary) !important;
+}
+
+.campaign-card-meta,
+.campaign-card-meta span {
+  color: var(--text-secondary) !important;
+}
+
+.character-card-name {
+  color: var(--text-primary) !important;
+}
+
+.character-card-class {
+  color: var(--text-secondary) !important;
+}
+
+.character-stat-label {
+  color: var(--text-secondary) !important;
+}
+
+.character-stat-value {
+  color: var(--primary-600) !important;
+}
+
+.session-date,
+.session-info h4 {
+  color: var(--text-primary) !important;
+}
+
+.empty-state-title {
+  color: var(--text-primary) !important;
+}
+
+.empty-state-message {
+  color: var(--text-secondary) !important;
+}
+/* ===== LIBRARY PAGE - COMPLETE TEXT VISIBILITY FIX ===== */
+
+/* Library item cards */
+body.theme-dark .library-item {
+  background: var(--bg-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+/* Item title */
+body.theme-dark .library-item .item-title {
+  color: var(--text-primary) !important;
+}
+
+/* Item description */
+body.theme-dark .library-item .item-description {
+  color: var(--text-secondary) !important;
+}
+
+/* Item header section */
+body.theme-dark .item-header {
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .item-header * {
+  color: inherit !important;
+}
+
+/* Item badges (Level, Rarity, CR, etc.) - CRITICAL FIX */
+body.theme-dark .item-badge {
+  opacity: 1 !important;
+}
+
+body.theme-dark .item-badge.badge-spell {
+  background: rgba(59, 130, 246, 0.2) !important;
+  color: #60a5fa !important;
+}
+
+body.theme-dark .item-badge.badge-item {
+  background: rgba(245, 158, 11, 0.2) !important;
+  color: #fbbf24 !important;
+}
+
+body.theme-dark .item-badge.badge-monster {
+  background: rgba(239, 68, 68, 0.2) !important;
+  color: #f87171 !important;
+}
+
+body.theme-dark .item-badge.badge-rule {
+  background: rgba(16, 185, 129, 0.2) !important;
+  color: #34d399 !important;
+}
+
+/* Item stats section - WHITE BOXES FIX */
+body.theme-dark .item-stats {
+  color: var(--text-primary) !important;
+}
+
+/* Stat tags (the small white boxes) - CRITICAL FIX */
+body.theme-dark .stat-tag {
+  background: var(--bg-secondary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+/* Library header */
+body.theme-dark .library-header {
+  background: var(--bg-primary) !important;
+}
+
+/* Search bar in library */
+body.theme-dark .library-header .search-bar {
+  background: var(--bg-secondary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+body.theme-dark .library-header .search-bar::placeholder {
+  color: var(--text-tertiary) !important;
+}
+
+/* Category tabs */
+body.theme-dark .category-tabs {
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .category-tab {
+  background: var(--bg-secondary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+body.theme-dark .category-tab:hover {
+  border-color: var(--primary-500) !important;
+}
+
+body.theme-dark .category-tab.active {
+  background: var(--primary-500) !important;
+  color: white !important;
+  border-color: var(--primary-500) !important;
+}
+
+body.theme-dark .category-tab span {
+  color: inherit !important;
+}
+
+/* Library content area */
+body.theme-dark .library-content {
+  background: var(--bg-primary) !important;
+}
+
+/* Library grid */
+body.theme-dark .library-grid {
+  color: var(--text-primary) !important;
+}
+
+/* Detail modal for library items */
+body.theme-dark .detail-modal .modal-container {
+  background: var(--bg-primary) !important;
+}
+
+body.theme-dark .detail-content {
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .detail-title {
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .detail-section {
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .detail-label {
+  color: var(--text-primary) !important;
+  font-weight: 700;
+}
+
+body.theme-dark .detail-text {
+  color: var(--text-secondary) !important;
+}
+
+/* Make sure all spans inside library items are visible */
+body.theme-dark .library-item span {
+  color: inherit !important;
+}
+
+body.theme-dark .item-stats span {
+  color: var(--text-primary) !important;
+}
+
+/* Empty state in library */
+body.theme-dark .library-grid .empty-state {
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .library-grid .empty-state-title {
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .library-grid .empty-state-message {
+  color: var(--text-secondary) !important;
+}
+/* ===== LIBRARY PAGE - BLUE THEME FIX ===== */
+
+body.theme-blue .library-item {
+  background: white !important;
+  border-color: var(--border-color) !important;
+}
+
+body.theme-blue .library-item .item-title {
+  color: var(--text-primary) !important;
+}
+
+body.theme-blue .library-item .item-description {
+  color: var(--text-secondary) !important;
+}
+
+body.theme-blue .stat-tag {
+  background: var(--bg-secondary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+body.theme-blue .library-header {
+  background: white !important;
+}
+
+body.theme-blue .library-content {
+  background: white !important;
+}
+
+body.theme-blue .category-tab {
+  background: white !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+body.theme-blue .category-tab.active {
+  background: var(--primary-500) !important;
+  color: white !important;
+}
+
+body.theme-blue .search-bar {
+  background: white !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+/* ===== CHARACTER SHEET TEXT ===== */
+
+.character-name-input,
+.char-basic-info input {
+  color: var(--text-primary) !important;
+  opacity: 1 !important;
+}
+
+.ability-label {
+  color: white !important;
+  opacity: 1 !important;
+}
+
+.ability-score-input {
+  color: white !important;
+  opacity: 1 !important;
+  font-weight: 800 !important;
+}
+
+.ability-modifier {
+  color: white !important;
+  opacity: 1 !important;
+}
+
+.stat-label {
+  color: var(--text-secondary) !important;
+}
+
+.stat-input {
+  color: var(--primary-600) !important;
+}
+
+.skill-name {
+  color: var(--text-primary) !important;
+}
+
+.skill-modifier {
+  color: var(--primary-600) !important;
+}
+
+.item-name {
+  color: var(--text-primary) !important;
+}
+
+.item-details {
+  color: var(--text-secondary) !important;
+}
+
+.spell-name {
+  color: var(--primary-600) !important;
+}
+
+.spell-description {
+  color: var(--text-secondary) !important;
+}
+
+/* ===== CAMPAIGN TEXT ===== */
+
+.campaign-card h3,
+.npc-card h3,
+.quest-card h3,
+.map-card h3 {
+  color: var(--text-primary) !important;
+}
+
+.campaign-card p,
+.npc-card p,
+.quest-card p,
+.map-card p {
+  color: var(--text-secondary) !important;
+}
+
+.quest-status {
+  opacity: 1 !important;
+}
+
+.player-name {
+  color: var(--text-primary) !important;
+}
+
+.player-details p {
+  color: var(--text-secondary) !important;
+}
+
+.invite-code {
+  color: var(--primary-600) !important;
+}
+
+.session-card h4 {
+  color: var(--text-primary) !important;
+}
+
+.session-meta {
+  color: var(--text-secondary) !important;
+}
+
+/* ===== SESSION TEXT ===== */
+
+.session-title {
+  color: white !important;
+}
+
+.session-status-badge {
+  color: white !important;
+}
+
+.initiative-title {
+  color: var(--text-primary) !important;
+}
+
+.initiative-name {
+  color: inherit !important;
+}
+
+.initiative-value {
+  color: inherit !important;
+}
+
+.initiative-item {
+  color: var(--text-primary) !important;
+}
+
+.initiative-item.active {
+  color: white !important;
+}
+
+.initiative-item.active .initiative-name,
+.initiative-item.active .initiative-value {
+  color: white !important;
+}
+
+.player-name {
+  color: var(--text-primary) !important;
+}
+
+.player-hp-text {
+  color: var(--text-secondary) !important;
+}
+
+.log-entry {
+  color: var(--text-primary) !important;
+}
+
+.log-timestamp {
+  color: var(--text-secondary) !important;
+}
+
+.quick-stat-label {
+  color: var(--text-secondary) !important;
+}
+
+.quick-stat-value,
+.hp-current,
+.hp-max {
+  color: var(--text-primary) !important;
+}
+
+/* ===== LIBRARY TEXT ===== */
+
+.library-item .item-title {
+  color: var(--text-primary) !important;
+}
+
+.library-item .item-description {
+  color: var(--text-secondary) !important;
+}
+
+.item-badge {
+  opacity: 1 !important;
+}
+
+.stat-tag {
+  color: var(--text-secondary) !important;
+}
+
+.detail-title {
+  color: var(--text-primary) !important;
+}
+
+.detail-label {
+  color: var(--text-primary) !important;
+}
+
+.detail-text {
+  color: var(--text-secondary) !important;
+}
+
+/* ===== SETTINGS TEXT ===== */
+
+.settings-section-title {
+  color: var(--text-primary) !important;
+}
+
+.setting-label {
+  color: var(--text-primary) !important;
+}
+
+.setting-description {
+  color: var(--text-secondary) !important;
+}
+
+.stat-value {
+  color: var(--primary-600) !important;
+}
+
+.stat-label {
+  color: var(--text-secondary) !important;
+}
+
+.theme-option div {
+  color: var(--text-primary) !important;
+}
+
+.danger-zone-title {
+  color: var(--danger-500) !important;
+}
+
+.danger-zone-description {
+  color: var(--text-primary) !important;
+}
+
+/* ===== MODAL TEXT ===== */
+
+.modal-header h2 {
+  color: var(--text-primary) !important;
+}
+
+.modal-footer {
+  color: var(--text-secondary) !important;
+}
+
+.modal-footer a {
+  color: var(--primary-600) !important;
+}
+
+.form-group label {
+  color: var(--text-primary) !important;
+}
+
+/* ===== DARK THEME SPECIFIC FIXES ===== */
+
+body.theme-dark {
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .landing-page {
+  background: linear-gradient(-45deg, #020617, #0f172a, #1e293b, #334155);
+}
+
+body.theme-dark .features-section {
+  background: var(--bg-secondary);
+}
+
+body.theme-dark .how-it-works-section {
+  background: var(--bg-primary);
+}
+
+body.theme-dark .feature-card {
+  background: var(--bg-primary);
+  border-color: var(--border-color);
+}
+
+body.theme-dark .step-card {
+  background: var(--bg-primary);
+  border-color: var(--border-color);
+}
+
+body.theme-dark .footer-brand h3,
+body.theme-dark .footer-brand p,
+body.theme-dark .footer-column h4,
+body.theme-dark .footer-column a,
+body.theme-dark .footer-bottom p {
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+
+/* ===== BLUE THEME SPECIFIC FIXES ===== */
+
+body.theme-blue .hero-title,
+body.theme-blue .hero-subtitle,
+body.theme-blue .stat-number,
+body.theme-blue .stat-label,
+body.theme-blue .cta-title,
+body.theme-blue .cta-subtitle {
+  color: white !important;
+  text-shadow: 0 2px 10px rgba(12, 74, 110, 0.4);
+}
+
+body.theme-blue .section-title {
+  color: var(--text-primary) !important;
+}
+
+body.theme-blue .section-subtitle,
+body.theme-blue .feature-description,
+body.theme-blue .feature-list li {
+  color: var(--text-secondary) !important;
+}
+
+body.theme-blue .feature-card {
+  background: white;
+}
+
+body.theme-blue .step-card {
+  background: white;
+}
+
+/* ===== ENSURE ALL INPUTS ARE VISIBLE ===== */
+
+input,
+textarea,
+select {
+  color: var(--text-primary) !important;
+  opacity: 1 !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--text-tertiary) !important;
+  opacity: 0.7 !important;
+}
+
+/* ===== BUTTONS TEXT ===== */
+
+.btn {
+  opacity: 1 !important;
+}
+
+.btn-primary,
+.btn-success,
+.btn-danger,
+.btn-secondary,
+.btn-white {
+  color: white !important;
+}
+
+.btn-ghost {
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .btn-ghost {
+  color: white !important;
+}
+
+/* ===== SIDEBAR - ALWAYS WHITE TEXT ===== */
+
+.sidebar,
+.sidebar * {
+  color: white !important;
+}
+
+.sidebar .nav-link {
+  color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+  color: white !important;
+}
+
+/* ===== ENSURE NOTHING IS TRANSPARENT ===== */
+
+body.theme-dark *,
+body.theme-blue * {
+  opacity: 1;
+}
+
+/* Only allow opacity on specific decorative elements */
+.floating-shapes .shape {
+  opacity: 0.1;
+}
+
+.nav-link::before {
+  opacity: 0;
+}
+
+.nav-link:hover::before,
+.nav-link.active::before {
+  opacity: 1;
+}
+
+/* ===== DROPDOWN/SELECT TEXT ===== */
+
+select option {
+  color: var(--text-primary) !important;
+  background: var(--bg-primary) !important;
+}
+
+/* ===== TABLE TEXT (if you add tables later) ===== */
+
+table {
+  color: var(--text-primary) !important;
+}
+
+th {
+  color: var(--text-primary) !important;
+}
+
+td {
+  color: var(--text-secondary) !important;
+}
+
+/* ===== MAKE SURE CAMPAIGN LIST IS VISIBLE ===== */
+
+.campaign-list-item h4 {
+  color: var(--text-primary) !important;
+}
+
+.campaign-list-item p {
+  color: var(--text-secondary) !important;
+}
+
+/* ===== INVENTORY & SPELL TEXT ===== */
+
+.inventory-item .item-info {
+  color: var(--text-primary) !important;
+}
+
+.spell-item h4 {
+  color: var(--text-primary) !important;
+}
+
+.spell-item p {
+  color: var(--text-secondary) !important;
+}
+
+/* ===== TOAST NOTIFICATIONS ===== */
+
+.toast-title {
+  color: var(--gray-900) !important;
+}
+
+.toast-message {
+  color: var(--gray-700) !important;
+}
+
+body.theme-dark .toast {
+  background: var(--bg-primary) !important;
+  border-left-color: var(--primary-500) !important;
+}
+
+body.theme-dark .toast-title {
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .toast-message {
+  color: var(--text-secondary) !important;
+}
+
+/* ===== FINAL CATCH-ALL ===== */
+
+/* Ensure absolutely everything is visible */
+body.theme-dark div:not(.sidebar):not(.sidebar *),
+body.theme-dark span:not(.sidebar):not(.sidebar *),
+body.theme-dark p:not(.sidebar):not(.sidebar *),
+body.theme-dark label:not(.sidebar):not(.sidebar *) {
+  color: var(--text-primary);
+}
+
+body.theme-blue div:not(.sidebar):not(.sidebar *),
+body.theme-blue span:not(.sidebar):not(.sidebar *),
+body.theme-blue p:not(.sidebar):not(.sidebar *),
+body.theme-blue label:not(.sidebar):not(.sidebar *) {
+  color: var(--text-primary);
+}
+/* ===== RESET & BASE ===== */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, sans-serif;
+  background: var(--gray-100);
+  color: var(--gray-900);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ===== LANDING PAGE ===== */
+/* Landing Page Background - Theme Aware */
+.landing-page {
+  background: linear-gradient(-45deg, #1e1b4b, #312e81, #4338ca, #6366f1);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+}
+
+body.theme-dark .landing-page {
+  background: linear-gradient(-45deg, #020617, #0f172a, #1e293b, #334155);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+}
+
+body.theme-blue .landing-page {
+  background: linear-gradient(-45deg, #0c4a6e, #075985, #0369a1, #0ea5e9);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+}
+.landing-page {
+  background: linear-gradient(
+    135deg,
+    var(--dark-bg) 0%,
+    var(--primary-600) 100%
+  );
+  min-height: 100vh;
+}
+
+.landing-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: rgba(15, 23, 42, 0.8);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.logo-icon {
+  font-size: 2rem;
+  filter: drop-shadow(0 2px 8px rgba(99, 102, 241, 0.5));
+}
+
+.logo-text {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: white;
+  letter-spacing: -0.5px;
+}
+
+.nav-actions {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+/* Hero Section */
+.hero-section {
+  padding: 10rem 2rem 6rem;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.hero-title {
+  font-size: 4rem;
+  font-weight: 800;
+  color: white;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+  letter-spacing: -1px;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #60a5fa 0%, #a78bfa 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 3rem;
+  font-weight: 300;
+}
+
+.hero-cta {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 4rem;
+}
+
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: white;
+  margin-bottom: 0.5rem;
+}
+
+.stat-label {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Features Section */
+.features-section {
+  background: white;
+  padding: 6rem 2rem;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--gray-900);
+  margin-bottom: 1rem;
+}
+
+.section-subtitle {
+  font-size: 1.25rem;
+  color: var(--gray-600);
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.feature-card {
+  background: white;
+  padding: 2rem;
+  border-radius: var(--radius-xl);
+  border: 2px solid var(--gray-200);
+  transition: all var(--transition-base);
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-xl);
+  border-color: var(--primary-500);
+}
+
+.feature-icon-wrapper {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, var(--primary-500), var(--secondary-500));
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.feature-icon {
+  font-size: 2rem;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.feature-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--gray-900);
+}
+
+.feature-description {
+  color: var(--gray-600);
+  margin-bottom: 1.5rem;
+  line-height: 1.7;
+}
+
+.feature-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.feature-list li {
+  color: var(--gray-700);
+  font-size: 0.95rem;
+}
+
+/* How It Works */
+.how-it-works-section {
+  background: var(--gray-50);
+  padding: 6rem 2rem;
+}
+
+.steps-container {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto 1fr;
+  gap: 2rem;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.step-card {
+  background: white;
+  padding: 2.5rem;
+  border-radius: var(--radius-xl);
+  text-align: center;
+  box-shadow: var(--shadow-md);
+}
+
+.step-number {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, var(--primary-500), var(--secondary-500));
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  font-weight: 800;
+  margin: 0 auto 1.5rem;
+}
+
+.step-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.step-card p {
+  color: var(--gray-600);
+}
+
+.step-arrow {
+  font-size: 2rem;
+  color: var(--primary-500);
+}
+
+/* CTA Section */
+.cta-section {
+  background: linear-gradient(135deg, var(--primary-600), var(--secondary-500));
+  padding: 6rem 2rem;
+  text-align: center;
+}
+
+.cta-content {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.cta-title {
+  font-size: 3rem;
+  font-weight: 800;
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.cta-subtitle {
+  font-size: 1.25rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 2rem;
+}
+
+/* Footer */
+.landing-footer {
+  background: var(--dark-bg);
+  color: white;
+  padding: 4rem 2rem 2rem;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 3rem;
+  max-width: 1400px;
+  margin: 0 auto 3rem;
+}
+
+.footer-brand h3 {
+  margin-bottom: 1rem;
+}
+
+.footer-brand p {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.footer-column h4 {
+  margin-bottom: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.footer-column a {
+  display: block;
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  margin-bottom: 0.75rem;
+  transition: color var(--transition-fast);
+}
+
+.footer-column a:hover {
+  color: var(--primary-500);
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* ===== APP LAYOUT ===== */
+.app-layout {
+  display: flex;
+  flex-direction: column; /* Changed from row to column */
+  min-height: 100vh;
+  background: var(--bg-secondary);
+}
+
+/* Sidebar transformed to Top Nav */
+.sidebar {
+  width: 100%;
+  height: 72px; /* Fixed height for top bar */
+  background: var(--dark-bg);
+  color: white;
+  display: flex;
+  flex-direction: row; /* Horizontal */
+  align-items: center;
+  box-shadow: var(--shadow-md);
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  padding: 0 1rem; /* Reduced from 1.5rem */
+}
+
+.sidebar-header {
+  padding: 0;
+  border-bottom: none;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-right: 0.75rem; /* Further reduced from 1rem */
+  flex-shrink: 0;
+}
+
+.sidebar-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; /* Reduced from 0.75rem */
+}
+
+.sidebar-logo h2 {
+  font-size: 1.15rem; /* Reduced from 1.25rem */
+  font-weight: 700;
+}
+
+.sidebar-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 0.5rem;
+}
+
+.sidebar-nav {
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  padding: 0;
+  gap: 0; /* Reduced from 0.125rem */
+  overflow: visible;
+  min-width: 0; /* Allow the nav section to shrink to fit container */
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem; /* Further reduced from 0.4rem */
+  padding: 0.5rem 0.4rem; /* Further reduced from 0.6rem 0.75rem */
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  transition: all var(--transition-fast);
+  position: relative;
+  white-space: nowrap;
+  font-size: 0.95rem;
+}
+
+.nav-link::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  width: auto;
+  background: var(--primary-500);
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+}
+
+.nav-link:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: white;
+}
+
+.nav-link.active {
+  background: rgba(99, 102, 241, 0.15);
+  color: white;
+}
+
+.nav-link.active::before {
+  opacity: 1;
+}
+
+.nav-icon {
+  font-size: 1.15rem; /* Reduced from 1.25rem */
+}
+
+.sidebar-footer {
+  padding: 0;
+  border-top: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; /* Further reduced from 0.75rem */
+  flex-shrink: 0;
+  min-width: max-content;
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.4rem 0.75rem; /* Reduced from 0.5rem 1rem */
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius-lg);
+}
+
+.user-avatar {
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(135deg, var(--primary-500), var(--secondary-500));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.user-info {
+  flex: 1;
+}
+
+.user-name {
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.user-role {
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  overflow-y: auto;
+  background: var(--gray-100);
+}
+
+.top-bar {
+  background: white;
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid var(--gray-200);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.page-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--gray-900);
+  margin-bottom: 0.25rem;
+}
+
+.page-subtitle {
+  color: var(--gray-600);
+  font-size: 0.95rem;
+}
+
+.top-bar-actions {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.icon-btn {
+  width: 44px;
+  height: 44px;
+  background: var(--gray-100);
+  border: none;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  position: relative;
+  font-size: 1.25rem;
+}
+
+.icon-btn:hover {
+  background: var(--gray-200);
+  transform: scale(1.05);
+}
+
+.notification-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  background: var(--danger-500);
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.15rem 0.4rem;
+  border-radius: 12px;
+  min-width: 20px;
+  text-align: center;
+}
+
+/* Dashboard Views */
+.dashboard-view {
+  padding: 2rem;
+}
+
+/* Quick Actions */
+.quick-actions-section {
+  margin-bottom: 2rem;
+}
+
+.action-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.action-card {
+  background: white;
+  border: 2px solid var(--gray-200);
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  text-align: left;
+}
+
+.action-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--primary-500);
+}
+
+.action-card-icon {
+  font-size: 3rem;
+  flex-shrink: 0;
+}
+
+.action-card-content h3 {
+  font-size: 1.125rem;
+  margin-bottom: 0.25rem;
+  color: var(--gray-900);
+}
+
+.action-card-content p {
+  font-size: 0.875rem;
+  color: var(--gray-600);
+}
+
+/* Content Sections */
+.content-section {
+  background: white;
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.section-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.section-header-row .section-title {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+/* Responsive */
+@media (max-width: 1200px) { /* Increased from 1024px to handle more nav items */
+  .sidebar {
+    height: auto;
+    min-height: 72px;
+    flex-wrap: wrap;
+    padding: 0.5rem 1.5rem;
+  }
+
+  .sidebar-header {
+    width: 100%;
+    margin-right: 0;
+    justify-content: space-between;
+  }
+
+  .sidebar-nav {
+    display: none; /* Hide nav by default on mobile */
+    width: 100%;
+    flex-direction: column;
+    padding: 1rem 0;
+    gap: 0;
+  }
+
+  .sidebar.open .sidebar-nav {
+    display: flex; /* Show nav when open */
+  }
+
+  .sidebar-footer {
+    display: none; /* Hide footer by default on mobile */
+    width: 100%;
+    padding: 1rem 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    justify-content: space-between;
+  }
+
+  .sidebar.open .sidebar-footer {
+    display: flex; /* Show footer when open */
+  }
+
+  .sidebar-toggle {
+    display: block;
+  }
+
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .steps-container {
+    grid-template-columns: 1fr;
+  }
+
+  .step-arrow {
+    transform: rotate(90deg);
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-cta {
+    flex-direction: column;
+  }
+
+  .action-cards {
+    grid-template-columns: 1fr;
+  }
+}
+/* ===== DICE ROLLER MODAL - DARK THEME COMPLETE FIX ===== */
+
+/* Dice modal container */
+body.theme-dark #diceModal .modal-container {
+  background: var(--bg-primary) !important;
+}
+
+/* Dice roller modal specific */
+body.theme-dark .dice-roller-modal {
+  color: var(--text-primary) !important;
+}
+
+/* Dice buttons grid */
+body.theme-dark .dice-buttons-grid {
+  opacity: 1 !important;
+}
+
+/* Individual dice buttons */
+body.theme-dark .dice-btn {
+  background: var(--bg-primary) !important;
+  border-color: var(--primary-500) !important;
+  color: var(--primary-500) !important;
+}
+
+body.theme-dark .dice-btn:hover {
+  background: var(--primary-500) !important;
+  color: white !important;
+}
+
+body.theme-dark .dice-btn.highlight {
+  background: var(--primary-500) !important;
+  color: white !important;
+}
+
+/* Dice result display box - CRITICAL FIX */
+body.theme-dark .dice-result-display {
+  background: var(--bg-secondary) !important;
+  border: 2px solid var(--border-color) !important;
+}
+
+/* Dice result number - THE KEY FIX */
+body.theme-dark .dice-result-display .dice-result-number {
+  color: var(--text-primary) !important;
+  opacity: 1 !important;
+}
+
+/* Dice result label */
+body.theme-dark .dice-result-display .dice-result-label {
+  color: var(--text-secondary) !important;
+  opacity: 1 !important;
+}
+
+/* Dice prompt text */
+body.theme-dark .dice-prompt {
+  color: var(--text-secondary) !important;
+}
+
+/* Dice modifiers section */
+body.theme-dark .dice-modifiers {
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .dice-modifiers label {
+  color: var(--text-primary) !important;
+}
+
+body.theme-dark .dice-modifiers input {
+  background: var(--bg-secondary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+/* Critical success in dice modal */
+body.theme-dark .dice-result-display .critical-success {
+  color: var(--success-500) !important;
+}
+
+/* Critical fail in dice modal */
+body.theme-dark .dice-result-display .critical-fail {
+  color: var(--danger-500) !important;
+}
+
+/* Make absolutely sure all text in dice result is visible */
+body.theme-dark .dice-result-display * {
+  opacity: 1 !important;
+}
+
+body.theme-dark .dice-result-display div {
+  color: inherit !important;
+}
+
+/* ===== LIGHT THEME - DICE MODAL FIX ===== */
+
+body.theme-light .dice-result-display {
+  background: var(--gray-50) !important;
+}
+
+body.theme-light .dice-result-display .dice-result-number {
+  color: var(--primary-600) !important;
+}
+
+body.theme-light .dice-result-display .dice-result-label {
+  color: var(--gray-600) !important;
+}
+
+body.theme-light .dice-btn {
+  background: white !important;
+  border-color: var(--primary-500) !important;
+  color: var(--primary-600) !important;
+}
+
+body.theme-light .dice-btn:hover {
+  background: var(--primary-500) !important;
+  color: white !important;
+}
+
+body.theme-light .dice-prompt {
+  color: var(--gray-600) !important;
+}
+/* ===== SIDEBAR APPEARANCE SECTION ===== */
+
+.sidebar-appearance {
+  padding: 1.5rem 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  margin-top: auto;
+}
+
+.appearance-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.appearance-header .nav-icon {
+  font-size: 1.125rem;
+}
+
+.appearance-title {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.theme-selector {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: space-between;
+}
+
+.theme-option-btn {
+  flex: 1;
+  padding: 0.75rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  position: relative;
+}
+
+.theme-option-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.4);
+  transform: translateY(-2px);
+}
+
+.theme-option-btn.active {
+  background: var(--primary-500);
+  border-color: var(--primary-500);
+  box-shadow: 0 0 15px rgba(99, 102, 241, 0.5);
+}
+
+.theme-option-btn.active::after {
+  content: "✓";
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  width: 18px;
+  height: 18px;
+  background: var(--success-500);
+  color: white;
+  border-radius: 50%;
+  font-size: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  border: 2px solid var(--dark-bg);
+}
+
+.theme-icon {
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+/* Hover effects for each theme */
+.theme-option-btn[data-theme="light"]:hover {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.2),
+    rgba(243, 244, 246, 0.2)
+  );
+}
+
+.theme-option-btn[data-theme="dark"]:hover {
+  background: linear-gradient(
+    135deg,
+    rgba(15, 23, 42, 0.3),
+    rgba(30, 41, 59, 0.3)
+  );
+}
+
+.theme-option-btn[data-theme="blue"]:hover {
+  background: linear-gradient(
+    135deg,
+    rgba(14, 165, 233, 0.2),
+    rgba(6, 182, 212, 0.2)
+  );
+}
+
+/* Animation on theme change */
+@keyframes themeChange {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.theme-option-btn.active {
+  animation: themeChange 0.3s ease;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .sidebar-appearance {
+    padding: 1rem 0.75rem;
+  }
+
+  .theme-selector {
+    gap: 0.375rem;
+  }
+
+  .theme-option-btn {
+    padding: 0.625rem;
+    font-size: 1.25rem;
+  }
+}
+
+/* RTL Mode adjustments */
+body.rtl-mode .sidebar-appearance {
+  text-align: right;
+}
+
+body.rtl-mode .appearance-header {
+  flex-direction: row-reverse;
+}
+
+body.rtl-mode .theme-selector {
+  flex-direction: row-reverse;
+}
+/* ===== BLUE THEME - DICE MODAL FIX ===== */
+
+body.theme-blue .dice-result-display {
+  background: var(--bg-secondary) !important;
+}
+
+body.theme-blue .dice-result-display .dice-result-number {
+  color: var(--text-primary) !important;
+}
+
+body.theme-blue .dice-result-display .dice-result-label {
+  color: var(--text-secondary) !important;
+}
+
+body.theme-blue .dice-btn {
+  background: white !important;
+  border-color: var(--primary-500) !important;
+  color: var(--primary-600) !important;
+}
+/* ===== ENHANCED GRAPHICS & ANIMATIONS ===== */
+
+/* Animated Gradient Background */
+body {
+  background: linear-gradient(-45deg, #1e1b4b, #312e81, #4338ca, #6366f1);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Particle Background for Landing Page */
+.landing-page {
+  position: relative;
+  overflow: hidden;
+}
+
+.landing-page::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background:
+    radial-gradient(
+      circle at 20% 50%,
+      rgba(99, 102, 241, 0.1) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      circle at 80% 80%,
+      rgba(139, 92, 246, 0.1) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      circle at 40% 20%,
+      rgba(59, 130, 246, 0.1) 0%,
+      transparent 50%
+    );
+  animation: floatParticles 20s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes floatParticles {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  33% {
+    transform: translate(30px, -30px) scale(1.1);
+  }
+  66% {
+    transform: translate(-20px, 20px) scale(0.9);
+  }
+}
+
+/* Floating Shapes */
+.floating-shapes {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.shape {
+  position: absolute;
+  opacity: 0.1;
+  animation: float 20s infinite ease-in-out;
+}
+
+.shape-1 {
+  width: 300px;
+  height: 300px;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  border-radius: 50%;
+  top: 10%;
+  left: 10%;
+  animation-delay: 0s;
+}
+
+.shape-2 {
+  width: 200px;
+  height: 200px;
+  background: linear-gradient(135deg, #3b82f6, #6366f1);
+  border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+  top: 60%;
+  right: 10%;
+  animation-delay: 3s;
+}
+
+.shape-3 {
+  width: 250px;
+  height: 250px;
+  background: linear-gradient(135deg, #8b5cf6, #a78bfa);
+  border-radius: 63% 37% 54% 46% / 55% 48% 52% 45%;
+  bottom: 10%;
+  left: 50%;
+  animation-delay: 6s;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  33% {
+    transform: translate(30px, -30px) rotate(120deg);
+  }
+  66% {
+    transform: translate(-20px, 20px) rotate(240deg);
+  }
+}
+
+/* Glassmorphism Effect */
+.glass-effect {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+/* Enhanced Hero Section with Particles */
+.hero-section {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+/* Animated Dice Icon */
+@keyframes diceRoll {
+  0%,
+  100% {
+    transform: rotate(0deg) translateY(0);
+  }
+  25% {
+    transform: rotate(90deg) translateY(-10px);
+  }
+  50% {
+    transform: rotate(180deg) translateY(0);
+  }
+  75% {
+    transform: rotate(270deg) translateY(-10px);
+  }
+}
+
+.logo-icon {
+  animation: diceRoll 4s ease-in-out infinite;
+  display: inline-block;
+}
+
+/* Glowing Text Effect */
+.gradient-text {
+  background: linear-gradient(135deg, #60a5fa 0%, #a78bfa 50%, #f472b6 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 3s linear infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+/* Feature Cards Hover Effect */
+.feature-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.feature-card::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    45deg,
+    transparent,
+    rgba(99, 102, 241, 0.1),
+    transparent
+  );
+  transform: rotate(45deg);
+  transition: all 0.6s;
+}
+
+.feature-card:hover::before {
+  left: 100%;
+}
+
+/* Button Ripple Effect */
+.btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  transform: translate(-50%, -50%);
+  transition:
+    width 0.6s,
+    height 0.6s;
+}
+
+.btn:active::after {
+  width: 300px;
+  height: 300px;
+}
+
+/* Card Shine Effect */
+.campaign-card,
+.character-card,
+.action-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.campaign-card::after,
+.character-card::after,
+.action-card::after {
+  content: "";
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  bottom: -50%;
+  left: -50%;
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.1) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: rotate(45deg) translateX(-100%);
+  transition: transform 0.6s;
+}
+
+.campaign-card:hover::after,
+.character-card:hover::after,
+.action-card:hover::after {
+  transform: rotate(45deg) translateX(100%);
+}
+
+/* Pulsing Notification Badge */
+@keyframes pulseBadge {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0.8;
+  }
+}
+
+.notification-badge {
+  animation: pulseBadge 2s ease-in-out infinite;
+}
+
+/* Sidebar Glow Effect */
+.sidebar {
+  position: relative;
+  box-shadow:
+    0 0 20px rgba(99, 102, 241, 0.3),
+    0 0 40px rgba(99, 102, 241, 0.2),
+    0 0 60px rgba(99, 102, 241, 0.1);
+}
+
+/* Nav Link Slide Effect */
+.nav-link {
+  position: relative;
+  overflow: hidden;
+}
+
+.nav-link::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    var(--primary-500),
+    var(--secondary-500)
+  );
+  transform: translateY(-100%);
+  transition: transform 0.3s ease;
+}
+
+.nav-link:hover::before,
+.nav-link.active::before {
+  transform: translateY(0);
+}
+
+/* Loading Spinner Enhancement */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spinGlow {
+  0%,
+  100% {
+    box-shadow: 0 0 20px rgba(99, 102, 241, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(99, 102, 241, 0.8);
+  }
+}
+
+.spinner {
+  animation:
+    spin 0.8s linear infinite,
+    spinGlow 1.6s ease-in-out infinite;
+}
+
+/* Status Dot Pulse */
+@keyframes statusPulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.5);
+    opacity: 0.5;
+  }
+}
+
+.status-dot {
+  animation: statusPulse 2s ease-in-out infinite;
+}
+
+/* Dice Roll Animation Enhancement */
+@keyframes diceRollEnhanced {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  25% {
+    transform: rotate(180deg) scale(1.2);
+  }
+  50% {
+    transform: rotate(360deg) scale(1);
+  }
+  75% {
+    transform: rotate(540deg) scale(1.2);
+  }
+  100% {
+    transform: rotate(720deg) scale(1);
+  }
+}
+
+.dice-result-number {
+  animation: diceRollEnhanced 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* Critical Hit Effect */
+@keyframes criticalHit {
+  0%,
+  100% {
+    text-shadow:
+      0 0 10px rgba(16, 185, 129, 0.8),
+      0 0 20px rgba(16, 185, 129, 0.6),
+      0 0 30px rgba(16, 185, 129, 0.4);
+  }
+  50% {
+    text-shadow:
+      0 0 20px rgba(16, 185, 129, 1),
+      0 0 40px rgba(16, 185, 129, 0.8),
+      0 0 60px rgba(16, 185, 129, 0.6);
+  }
+}
+
+.critical-success {
+  color: var(--success-500) !important;
+  animation: criticalHit 1s ease-in-out infinite;
+}
+
+/* Fumble Effect */
+@keyframes criticalFail {
+  0%,
+  100% {
+    text-shadow:
+      0 0 10px rgba(239, 68, 68, 0.8),
+      0 0 20px rgba(239, 68, 68, 0.6);
+  }
+  50% {
+    text-shadow:
+      0 0 20px rgba(239, 68, 68, 1),
+      0 0 40px rgba(239, 68, 68, 0.8);
+  }
+}
+
+.critical-fail {
+  color: var(--danger-500) !important;
+  animation: criticalFail 1s ease-in-out infinite;
+}
+
+/* HP Bar Gradient */
+.hp-bar-fill {
+  background: linear-gradient(
+    90deg,
+    var(--success-500) 0%,
+    var(--warning-500) 70%,
+    var(--danger-500) 100%
+  );
+  box-shadow: 0 2px 10px rgba(16, 185, 129, 0.5);
+  transition: all 0.5s ease;
+}
+
+/* Initiative Active Glow */
+.initiative-item.active {
+  animation: glowPulse 2s ease-in-out infinite;
+  box-shadow: 0 0 20px rgba(99, 102, 241, 0.6);
+}
+
+@keyframes glowPulse {
+  0%,
+  100% {
+    box-shadow: 0 0 20px rgba(99, 102, 241, 0.6);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(99, 102, 241, 0.9);
+  }
+}
+
+/* Map Grid Glow */
+.map-canvas {
+  box-shadow:
+    inset 0 0 50px rgba(99, 102, 241, 0.1),
+    0 0 20px rgba(99, 102, 241, 0.2);
+}
+
+/* Toast Slide In Animation */
+@keyframes toastSlideIn {
+  from {
+    transform: translateX(400px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.toast {
+  animation: toastSlideIn 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* Modal Fade & Scale */
+@keyframes modalFadeScale {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.modal.active .modal-container {
+  animation: modalFadeScale 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* Character Portrait Glow */
+.character-portrait,
+.character-card-avatar,
+.user-avatar {
+  box-shadow:
+    0 0 20px rgba(99, 102, 241, 0.4),
+    0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: box-shadow 0.3s ease;
+}
+
+.character-portrait:hover,
+.character-card-avatar:hover {
+  box-shadow:
+    0 0 30px rgba(99, 102, 241, 0.6),
+    0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Stat Box Hover Lift */
+.stat-box,
+.quick-stat-card {
+  transition: all 0.3s ease;
+}
+
+.stat-box:hover,
+.quick-stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(99, 102, 241, 0.2);
+}
+
+/* Search Bar Focus Glow */
+.search-bar:focus,
+.log-input:focus {
+  box-shadow:
+    0 0 0 3px rgba(99, 102, 241, 0.1),
+    0 0 20px rgba(99, 102, 241, 0.3);
+}
+
+/* Library Item Hover */
+.library-item {
+  transition: all 0.3s ease;
+}
+
+.library-item:hover {
+  box-shadow:
+    0 10px 40px rgba(99, 102, 241, 0.2),
+    0 0 20px rgba(99, 102, 241, 0.1);
+}
+
+/* Spell/Item Badge Shine */
+.item-badge {
+  position: relative;
+  overflow: hidden;
+}
+
+.item-badge::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
+  transition: left 0.5s;
+}
+
+.library-item:hover .item-badge::before {
+  left: 100%;
+}
+
+/* Session Header Gradient */
+.session-header {
+  background: linear-gradient(135deg, var(--dark-bg) 0%, #312e81 100%);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Action Button Pulse on Hover */
+.action-button:hover {
+  animation: buttonPulse 0.6s ease-in-out;
+}
+
+@keyframes buttonPulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+/* Campaign Tab Active Underline Animation */
+.tab-btn.active::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary-500), var(--secondary-500));
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    width: 0;
+    opacity: 0;
+  }
+  to {
+    width: 100%;
+    opacity: 1;
+  }
+}
+
+/* Floating Action Button */
+.floating-action-btn {
+  box-shadow:
+    0 10px 40px rgba(99, 102, 241, 0.4),
+    0 0 20px rgba(99, 102, 241, 0.3);
+  transition: all 0.3s ease;
+}
+
+.floating-action-btn:hover {
+  box-shadow:
+    0 15px 50px rgba(99, 102, 241, 0.5),
+    0 0 30px rgba(99, 102, 241, 0.4);
+  transform: translateY(-3px);
+}
+
+/* Settings Toggle Animation */
+.toggle-slider {
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.toggle-switch input:checked + .toggle-slider {
+  box-shadow: 0 0 10px rgba(99, 102, 241, 0.5);
+}
+
+/* Parallax Scroll Effect for Landing */
+.parallax-section {
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* Neon Border Effect */
+.neon-border {
+  border: 2px solid var(--primary-500);
+  box-shadow:
+    0 0 5px var(--primary-500),
+    0 0 10px var(--primary-500),
+    inset 0 0 5px var(--primary-500);
+  animation: neonPulse 1.5s ease-in-out infinite;
+}
+
+@keyframes neonPulse {
+  0%,
+  100% {
+    box-shadow:
+      0 0 5px var(--primary-500),
+      0 0 10px var(--primary-500),
+      inset 0 0 5px var(--primary-500);
+  }
+  50% {
+    box-shadow:
+      0 0 10px var(--primary-500),
+      0 0 20px var(--primary-500),
+      inset 0 0 10px var(--primary-500);
+  }
+}
+
+/* Typewriter Effect for Hero Text */
+@keyframes typewriter {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+.typewriter {
+  overflow: hidden;
+  border-right: 3px solid var(--primary-500);
+  white-space: nowrap;
+  animation:
+    typewriter 4s steps(40) 1s 1 normal both,
+    blink 500ms steps(40) infinite normal;
+}
+
+@keyframes blink {
+  from,
+  to {
+    border-color: transparent;
+  }
+  50% {
+    border-color: var(--primary-500);
+  }
+}
+
+/* 3D Card Flip Effect */
+.flip-card {
+  perspective: 1000px;
+}
+
+.flip-card-inner {
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--gray-100);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--primary-500), var(--secondary-500));
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--primary-600), var(--secondary-600));
+}
+
+/* Text Selection */
+::selection {
+  background: var(--primary-500);
+  color: white;
+}
+
+::-moz-selection {
+  background: var(--primary-500);
+  color: white;
+}
+
+/* Skeleton Loading Animation */
+@keyframes skeletonLoading {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton-loader {
+  background: linear-gradient(
+    90deg,
+    var(--gray-200) 0%,
+    var(--gray-100) 50%,
+    var(--gray-200) 100%
+  );
+  background-size: 200% 100%;
+  animation: skeletonLoading 1.5s ease-in-out infinite;
+}
+#campaignsList {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+}
+
+#campaignsList .empty-state {
+  text-align: center;
+}
+/* ===== CLEAN RADIO BUTTON STYLE ===== */
+
+.radio-group {
+  display: flex;
+  gap: 1rem;
+}
+
+.radio-label {
+  padding: 1rem;
+  border: 2px solid #d1d5db;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hide default radio circle */
+.radio-label input {
+  display: none;
+}
+
+/* Hover effect */
+.radio-label:hover {
+  border-color: #6366f1;
+  background: rgba(99, 102, 241, 0.05);
+}
+
+/* Selected effect */
+.radio-label input:checked + * {
+  color: #6366f1;
+}
+
+.radio-label input:checked {
+}
+
+.radio-label input:checked ~ * {
+  color: #6366f1;
+}
+
+
+
+/* ===== FIXED ACCOUNT TYPE STYLE ===== */
+
+/* FORCE STABLE RADIO LAYOUT */
+
+.radio-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  justify-content: center; /* center inside modal */
+}
+
+.radio-label {
+  padding: 10px 18px;
+  border: 2px solid #d1d5db;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+  text-align: center;
+  white-space: nowrap;   /* prevent stretching */
+}
+
+.radio-label input {
+  display: none;
+}
+
+.radio-label:hover {
+  border-color: #6366f1;
+}
+
+.radio-label:has(input:checked) {
+  border-color: #6366f1;
+  background: rgba(99, 102, 241, 0.1);
+  color: #6366f1;
+}
+
+
+.modal-content {
+  margin: auto !important;
+}
+/* Hide custom radio emoji */
+.radio-custom {
+  display: none !important;
+}
